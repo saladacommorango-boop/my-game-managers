@@ -1,0 +1,42 @@
+{
+  "V132": {
+    "arquivos": 39,
+    "registros": 85997,
+    "avisos": []
+  },
+  "originais_reais_recuperados": {
+    "arquivos": 17,
+    "registros": 62205,
+    "avisos": [
+      "data/CommandViewer/CommandViewer.pac (membros não suportados: Cviewer_000_RG.csv, Cviewer_001_JN.csv, Cviewer_002_NO.csv, Cviewer_003_RC.csv, Cviewer_004_TK.csv, Cviewer_005_TG.csv, Cviewer_006_LC.csv, Cviewer_007_AR.csv, Cviewer_008_BN.csv, Cviewer_009_CA.csv, Cviewer_010_HA.csv, Cviewer_011_NY.csv, Cviewer_012_TB.csv, Cviewer_013_HZ.csv, Cviewer_014_MU.csv, Cviewer_015_MK.csv, Cviewer_016_VH.csv, Cviewer_017_PT.csv, Cviewer_018_RL.csv, Cviewer_019_IZ.csv)",
+      "data/library/eng/library.pac (membros não suportados: library.lmd)",
+      "data/library/jpn/library.pac (membros não suportados: library.lmd)"
+    ]
+  },
+  "cobertura_combinada": {
+    "arquivos": 41,
+    "registros": 103083,
+    "observacao": "União de amostras distintas; não corresponde à instalação Steam completa."
+  },
+  "testes": [
+    "leitura PAC original e traduzido",
+    "associação JP por ID",
+    "importação CSV por ID",
+    "bloqueio de comandos inválidos",
+    "preservação dos membros não textuais e IDs",
+    "salvar/reabrir projeto",
+    "migração V002 somente textos",
+    "rejeição V002 com texturas",
+    "mod ZIP manual e instalador: conteúdo e SHA256",
+    "DCC e receitas somente leitura",
+    "IDLIST UTF-16LE e linhas preservadas, exportação somente TXT",
+    "descoberta de PAC em pasta desconhecida e ID novo simulado"
+  ],
+  "resultado": "OK",
+  "nao_testado": [
+    "instalação Steam completa",
+    "execução do instalador no Windows",
+    "interface gráfica em Windows",
+    "renderização e comportamento no jogo"
+  ]
+}

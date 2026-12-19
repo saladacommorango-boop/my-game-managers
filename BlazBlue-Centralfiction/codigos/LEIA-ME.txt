@@ -1,0 +1,104 @@
+BLAZBLUE CENTRALFICTION — GERENCIADOR V006 BETA
+Editor de textos e criador de mods — navegação por categorias e filtro de textos úteis
+Desenvolvimento: GKariel, com auxílio de IA.
+Programa independente, sem afiliação à Arc System Works.
+
+INICIAR (WINDOWS)
+1. Extraia este ZIP fora da instalação do jogo.
+2. Instale Python 3.10 ou superior com Tcl/Tk, se necessário.
+3. Execute ABRIR_GERENCIADOR.bat.
+Sem bibliotecas de terceiros. Não são incluídos arquivos do jogo.
+
+LER O JOGO ORIGINAL
+Projeto > Ler pasta do jogo: escolha a pasta que contém data (ou data).
+ZIP com arquivos organizados em data/... também é aceito.
+O gerenciador examina a árvore da pasta data e os cabeçalhos PAC, inclusive
+em pastas novas e sem eng no caminho. Não usa lista fixa de PACs nem de IDs.
+Reconhece PAC FPAC/DFASFPAC com string.atf (ou um único membro ATF) e
+arquivos *_idlist.txt em UTF-16LE, entre eles os menus eng_idlist.txt.
+A base de trabalho é ENG e os arquivos neutros; a referência JPN é associada
+por ID quando existe. Outros idiomas são identificados no inventário, não
+duplicados como documentos editáveis. IDs exclusivos JPN são contabilizados.
+Se a instalação estiver traduzida, a tradução existente vira a base ENG.
+Para uma atualização do jogo, releia a instalação atualizada em novo projeto.
+Arquivos novos com formatos compatíveis e IDs novos são descobertos.
+Se o formato binário mudar, poderá ser necessário atualizar o gerenciador.
+Arquivos sem suporte são inventariados sem tentar modificá-los.
+
+INVENTÁRIO DA LEITURA
+Abra Validação > Inventário da leitura para ver os arquivos reconhecidos,
+formatos não reconhecidos, referências, arquivos sem ATF e dados protegidos.
+Se aparecerem poucos arquivos ou categorias vazias, use Validação > Salvar
+diagnóstico da leitura. O JSON traz caminhos relativos, contagens e avisos,
+sem diálogos. Envie esse relatório para investigar incompatibilidades.
+O dcc_text1.pac é lido e permanece bloqueado por histórico de crash.
+ChallengeComboRecipe.pac é lido e bloqueado por conter códigos de receitas.
+CommandViewer.pac (CSV estruturais) e library.pac (LMD) são catalogados,
+mas ainda não editados. ATF avulso também não é editado nesta versão.
+Fontes e texturas não são alteradas. A fonte ABC é lida exclusivamente
+para validar glifos e estimar larguras; se estiver ausente/incompatível,
+os textos permanecem consultáveis, mas bloqueados para edição.
+Projetos V001/V002/V003 de texto são aceitos quando compatíveis;
+projetos com alterações de texturas/fontes incorporadas podem ser recusados.
+
+EDITAR
+A V006 abre em Todos os textos, com o filtro Textos para editar ativo.
+Na coluna esquerda, clique na categoria: Menus, História principal,
+Histórias secundárias, Arcade Ato 1, Ato 2, Ato 3, Tutoriais, Desafios,
+Glossário, Galeria, Vitórias, títulos, loja, lobby etc.
+Cada categoria mostra textos para editar / registros totais; expanda
+para ver os arquivos/episódios. O filtro padrão oculta códigos, nomes
+protegidos, símbolos, textos totalmente japoneses e mistos JP/EN.
+Status > Todos revela tudo. Status > Japonês no ENG ou Misto JP/EN
+separa esses casos para consulta. Em projetos novos, textos puramente
+japoneses na base ENG são preservados e bloqueados. Os textos mistos
+continuam consultáveis/editáveis quando apropriado; revise manualmente.
+Projetos antigos não têm suas classificações/traduções sobrescritas.
+A contagem de textos para editar é uma triagem conservadora por escrita,
+proteções e fontes; não é uma contagem de traduções realmente pendentes.
+Em Todos os textos, a busca é global; em uma categoria, pesquisa todos
+os arquivos daquela categoria. Status, classe e critérios técnicos
+refinam a busca. Filtro padrão restaura a visualização limpa. Status > Todos mostra tudo.
+Para exportar/importar um único arquivo selecione um arquivo na árvore
+ou um registro dele. A edição e o CSV continuam associados ao arquivo
+e ID originais, mesmo quando o mesmo ID aparece em outro PAC.
+As contagens incluem códigos e nomes protegidos, não apenas falas.
+JP/ENG são referências somente leitura. A lista e o editor começam
+com ENG e tradução; marque Exibir JP para abrir a referência japonesa.
+Edite o painel de saída,
+clique Aplicar edição ou use Ctrl+Enter. Ctrl+S salva o projeto.
+Importe/exporte CSV UTF-8 com BOM, individualmente ou em lote.
+É possível importar texto de arquivo traduzido com os mesmos IDs.
+Células vazias não apagam traduções; use Restaurar EN.
+IDLIST preserva BOM, ordem, comentários, IDs, linhas e comandos ^n;.
+Reservas de fontes e listas CMDLIST são protegidas; mantenha os nomes
+de comandos compatíveis com as texturas originais.
+PACs ATF preservam membros não textuais. Os limites de largura e linhas
+são estimativas; não substituem teste visual no jogo.
+Não há tradução automática por IA.
+
+CRIAR MOD
+Mod manual (ZIP): somente arquivos alterados, com a hierarquia data/...,
+manifesto de verificação e instruções. Feche o jogo, faça backup e extraia
+data na raiz do jogo. Use idioma inglês.
+Criar instalador: ZIP com arquivos alterados, INSTALAR.bat, RESTAURAR.bat
+e script PowerShell. Extraia fora do jogo, execute INSTALAR.bat, selecione
+a pasta do jogo e confirme. O script valida SHA-256 e cria backup.
+A instalação exige a mesma base original usada para gerar o mod.
+Os arquivos originais não são alterados durante edição ou exportação.
+Arquivos protegidos não são exportados.
+
+VALIDAÇÃO
+V132: 39 arquivos de texto e 85.997 registros lidos (todos os arquivos
+textuais distribuídos no patch; fontes excluídas da edição).
+Amostras de originais recuperados do projeto V105/V095:
+17 arquivos de texto, 62.205 registros, inclusive menus, receitas e DCC.
+Cobertura combinada de 41 arquivos, 103.083 registros incluindo códigos
+internos, não equivalente a uma contagem de falas para traduzir.
+Foi testada a descoberta de PAC em nova pasta e de novo ID em IDLIST.
+Exportação, preservação da estrutura PAC e IDLIST e projetos reabertos
+foram validados offline. Consulte VALIDACAO_TESTES.json.
+VALIDACAO_NAVEGACAO.json: categorias, busca em todos os arquivos, filtros
+e controlador de navegação testados sem janela gráfica.
+Instalação Steam completa, interface Windows, instalador PowerShell e
+comportamento in-game ainda precisam de teste. Versão beta.

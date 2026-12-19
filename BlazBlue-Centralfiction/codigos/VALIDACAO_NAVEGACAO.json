@@ -1,0 +1,190 @@
+{
+  "V132": {
+    "textos_para_editar": 40320,
+    "japones_no_eng": 175,
+    "mistos_jp_en": 65,
+    "registros_ocultos_no_filtro_padrao": 45677,
+    "arquivos": 39,
+    "registros": 85997,
+    "categorias": {
+      "Menus e interface": {
+        "arquivos": 1,
+        "registros": 6144
+      },
+      "Seleção de personagens": {
+        "arquivos": 1,
+        "registros": 7
+      },
+      "História principal": {
+        "arquivos": 9,
+        "registros": 24826
+      },
+      "Histórias secundárias": {
+        "arquivos": 7,
+        "registros": 6591
+      },
+      "Histórias cômicas (Gag)": {
+        "arquivos": 1,
+        "registros": 3696
+      },
+      "Arcade — Ato 1": {
+        "arquivos": 1,
+        "registros": 7743
+      },
+      "Arcade — Ato 2": {
+        "arquivos": 1,
+        "registros": 8340
+      },
+      "Arcade — Ato 3": {
+        "arquivos": 1,
+        "registros": 10215
+      },
+      "Arcade — outros atos": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Tutoriais": {
+        "arquivos": 1,
+        "registros": 2863
+      },
+      "Desafios": {
+        "arquivos": 1,
+        "registros": 1503
+      },
+      "Glossário e biblioteca": {
+        "arquivos": 2,
+        "registros": 1594
+      },
+      "Galeria": {
+        "arquivos": 1,
+        "registros": 1321
+      },
+      "Frases de vitória": {
+        "arquivos": 3,
+        "registros": 4451
+      },
+      "Títulos de jogador": {
+        "arquivos": 1,
+        "registros": 4248
+      },
+      "Loja e moedas": {
+        "arquivos": 2,
+        "registros": 448
+      },
+      "Sala e lobby": {
+        "arquivos": 2,
+        "registros": 615
+      },
+      "Créditos": {
+        "arquivos": 4,
+        "registros": 1392
+      },
+      "DCC (protegido)": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Outros textos": {
+        "arquivos": 0,
+        "registros": 0
+      }
+    },
+    "busca_global": "OK",
+    "filtros": "OK",
+    "controlador": "OK (controlador sem janela)",
+    "avisos": 0
+  },
+  "ORIGINAIS_RECUPERADOS": {
+    "textos_para_editar": 21762,
+    "japones_no_eng": 6502,
+    "mistos_jp_en": 31,
+    "registros_ocultos_no_filtro_padrao": 40443,
+    "arquivos": 17,
+    "registros": 62205,
+    "categorias": {
+      "Menus e interface": {
+        "arquivos": 1,
+        "registros": 6144
+      },
+      "Seleção de personagens": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "História principal": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Histórias secundárias": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Histórias cômicas (Gag)": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Arcade — Ato 1": {
+        "arquivos": 1,
+        "registros": 7743
+      },
+      "Arcade — Ato 2": {
+        "arquivos": 1,
+        "registros": 8340
+      },
+      "Arcade — Ato 3": {
+        "arquivos": 1,
+        "registros": 10215
+      },
+      "Arcade — outros atos": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Tutoriais": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "Desafios": {
+        "arquivos": 1,
+        "registros": 11092
+      },
+      "Glossário e biblioteca": {
+        "arquivos": 2,
+        "registros": 1594
+      },
+      "Galeria": {
+        "arquivos": 1,
+        "registros": 1321
+      },
+      "Frases de vitória": {
+        "arquivos": 3,
+        "registros": 4451
+      },
+      "Títulos de jogador": {
+        "arquivos": 1,
+        "registros": 4248
+      },
+      "Loja e moedas": {
+        "arquivos": 2,
+        "registros": 448
+      },
+      "Sala e lobby": {
+        "arquivos": 2,
+        "registros": 615
+      },
+      "Créditos": {
+        "arquivos": 0,
+        "registros": 0
+      },
+      "DCC (protegido)": {
+        "arquivos": 1,
+        "registros": 5994
+      },
+      "Outros textos": {
+        "arquivos": 0,
+        "registros": 0
+      }
+    },
+    "busca_global": "OK",
+    "filtros": "OK",
+    "controlador": "OK (controlador sem janela)",
+    "avisos": 3
+  }
+}
