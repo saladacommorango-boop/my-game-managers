@@ -1,48 +1,75 @@
 # Gkariel Mods — Traduções PT-BR e Gerenciadores
 
-Repositório público dedicado a **traduções para português brasileiro (PT-BR)**, gerenciadores de textos e ferramentas de modificação de jogos para PC.
+Projetos comunitários independentes para tradução e modificação de jogos de PC. Aqui você encontra **traduções prontas para instalar** e **gerenciadores para criar suas próprias modificações**.
 
-Os projetos serão disponibilizados gradualmente. **Estar nesta lista não significa que o download já esteja publicado ou que o projeto esteja concluído.** Consulte a seção [Releases](../../releases) para encontrar as versões disponíveis e seus avisos de compatibilidade.
+[Releases e downloads](https://github.com/saladacommorango-boop/my-game-managers/releases) · [Reportar um problema](https://github.com/saladacommorango-boop/my-game-managers/issues)
+
+## Gerenciadores disponíveis
+
+| Jogo | Versão | Funcionalidades | Download e documentação |
+| --- | --- | --- | --- |
+| **BlazBlue: Centralfiction** | V007 Beta | Textos, CSV, fontes PT-BR opcionais, exportação Drag and Drop e instalador | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/blazblue-v007) · [Documentação e código](BlazBlue-Centralfiction/) |
+| **Nitroplus Blasterz: Heroines Infinite Duel** | V1.18 Experimental | Textos, fontes, texturas compatíveis, atlas somente leitura, Drag and Drop e instalador diferencial | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/nitroplus-v1.18) · [Documentação e código](Nitroplus-Blasterz/) |
+
+## Requisitos dos gerenciadores
+
+Instale o [Python para Windows](https://www.python.org/downloads/windows/) com Tcl/Tk (Tkinter) e use uma cópia compatível dos arquivos originais do seu jogo. Não é necessário instalar dependências para usar as traduções prontas abaixo.
+
+| Gerenciador | Requisitos | Instalação das dependências |
+| --- | --- | --- |
+| **BlazBlue V007** | Python 3.10+ e Tkinter. Para gerar fontes PT-BR: [NumPy](https://pypi.org/project/numpy/) ≥ 1.24 e [Pillow](https://pypi.org/project/Pillow/) ≥ 10.0 | Execute `INSTALAR_DEPENDENCIAS_FONTES.bat` para fontes. [Script](BlazBlue-Centralfiction/codigos/INSTALAR_DEPENDENCIAS_FONTES.bat) · [requirements-fontes.txt](BlazBlue-Centralfiction/codigos/requirements-fontes.txt) |
+| **Nitroplus V1.18** | Python 3 e Tkinter; [Pillow](https://pypi.org/project/Pillow/) ≥ 10.3 para texturas | Execute `INSTALAR_DEPENDENCIAS.bat`. [Script](Nitroplus-Blasterz/codigos/INSTALAR_DEPENDENCIAS.bat) · [requirements-texturas.txt](Nitroplus-Blasterz/codigos/requirements-texturas.txt) |
+
+### Como começar
+
+1. Baixe o gerenciador na Release correspondente e extraia o ZIP fora da pasta do jogo.
+2. Instale o Python e as dependências necessárias à ferramenta.
+3. Execute `ABRIR_GERENCIADOR.bat` (BlazBlue) ou `INICIAR_EDITOR.bat` (Nitroplus).
+4. Leia as instruções do projeto para importar os originais, editar e exportar com segurança.
+
+Os gerenciadores são experimentais. Consulte os formatos suportados e as limitações de cada projeto antes de exportar.
+
+## Traduções PT-BR independentes
+
+Não precisam de gerenciador, Python ou ModLoad.
+
+| Jogo | Versão | Instalação | Download |
+| --- | --- | --- | --- |
+| **Onechanbara Z2: Chaos** | V1.0 Experimental | Drag and Drop; somente textos, sem texturas | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-ptbr-v1.0) |
+| **Dead or Alive 5 Last Round** | V5.2 Experimental | Drag and Drop; substituição de `message.lnk`; selecionar idioma espanhol | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) |
+
+As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 de DOA5 não foi novamente validada em jogo após a reorganização do pacote.
 
 ## Projetos planejados
 
-| Jogo | Conteúdo previsto | Observações |
-| --- | --- | --- |
-| **Onechanbara Z2: Chaos** | Tradução PT-BR de textos + gerenciador de textos | Sem tradução de texturas; ferramentas limitadas a texto. |
-| **Tokyo Necro** | Gerenciador de textos da visual novel | Tradução e ferramentas serão identificadas separadamente nas Releases. |
-| **Demonbane** | Gerenciador de textos da visual novel | Tradução e ferramentas serão identificadas separadamente nas Releases. |
-| **[BlazBlue: Centralfiction](BlazBlue-Centralfiction/)** | Gerenciador de textos | **V007 Beta disponível** — experimental, geração opcional de fontes PT-BR e código-fonte documentado; sem edição geral de texturas. |
-| **[Nitroplus Blasterz: Heroines Infinite Duel](Nitroplus-Blasterz/)** | Gerenciador de textos e texturas | **V1.18 disponível** — experimental; Drag and Drop, edição de formatos reconhecidos e atlas somente leitura. |
-| **Dead or Alive 5** | Tradução PT-BR experimental | Versão experimental; limitações e compatibilidade serão documentadas. |
+| Jogo | Conteúdo |
+| --- | --- |
+| Onechanbara Z2: Chaos | Gerenciador de textos |
+| Tokyo Necro | Gerenciador de textos da visual novel |
+| Demonbane | Gerenciador de textos da visual novel |
 
-## Downloads
+A presença de um projeto nesta lista não significa que já exista uma versão pública disponível.
 
-- **BlazBlue: Centralfiction — V007 Beta:** [ZIP para download](BlazBlue-Centralfiction/downloads/BBCF_Gerenciador_V007_Beta.zip) · [documentação e código](BlazBlue-Centralfiction/).
-- **Nitroplus Blasterz — V1.18:** [ZIP para download](Nitroplus-Blasterz/downloads/Nitroplus_Blasterz_Gerenciador_V1_18.zip) · [documentação e código](Nitroplus-Blasterz/).
-- Acesse também **[Releases](../../releases)** para outros lançamentos, quando disponíveis. Leia as instruções e limitações de cada versão.
+## Segurança e compatibilidade
 
-## Instalação e segurança
-
-- Leia as instruções específicas de cada lançamento antes de instalar.
-- Faça backup dos arquivos originais do jogo.
-- Não misture arquivos de versões diferentes sem verificar a compatibilidade.
-- Projetos identificados como **experimentais** podem conter falhas e não têm funcionamento garantido em todas as versões do jogo.
-- Os pacotes não incluem cópias completas dos jogos; é necessário possuir a versão compatível.
-
-## Idiomas
-
-Documentação principal em **português brasileiro**. Descrições em inglês poderão ser adicionadas para facilitar a descoberta dos projetos.
+- Faça backup dos arquivos originais antes de instalar qualquer tradução ou mod.
+- Leia as instruções e avisos de compatibilidade da Release correspondente.
+- Versões experimentais podem conter falhas e não têm funcionamento garantido em todas as versões do jogo.
+- É necessário possuir uma instalação compatível do jogo. Os gerenciadores não incluem cópias completas dos jogos.
+- Para contribuir, consulte os guias técnicos e o código-fonte de cada gerenciador. Não anexe arquivos proprietários do jogo em issues públicas.
 
 ## Créditos
 
-**Gkariel Mods** — projetos independentes de tradução e modding, sem vínculo oficial com as desenvolvedoras ou distribuidoras dos jogos.
+**GK / Gkariel Mods** — traduções e ferramentas comunitárias independentes. Os jogos e seus recursos pertencem aos respectivos titulares. Sem vínculo oficial com desenvolvedoras e distribuidoras.
 
 ---
 
-# English
+## English
 
-**Gkariel Mods** is a public repository for Brazilian Portuguese (PT-BR) fan translations, text managers, and PC game modding tools.
+Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations and PC game modding tools.
 
-Planned projects include **Onechanbara Z2: Chaos** (text translation and text manager), **Tokyo Necro** and **Demonbane** (visual novel text managers), **BlazBlue: Centralfiction** (text manager), **Nitroplus Blasterz: Heroines Infinite Duel** (manager), and an **experimental Dead or Alive 5 PT-BR translation**.
+**Available managers:** [BlazBlue Centralfiction V007 Beta](BlazBlue-Centralfiction/) (text editor and optional Brazilian Portuguese glyph generation), and [Nitroplus Blasterz V1.18 Experimental](Nitroplus-Blasterz/) (text and supported texture editor). Both support manual ZIP export. [Python](https://www.python.org/downloads/windows/) with Tkinter is required; see the requirements table above for NumPy/Pillow dependencies.
 
-**Downloads:** [BlazBlue Centralfiction Text Manager V007 Beta](BlazBlue-Centralfiction/) is available (experimental, documented source). [Nitroplus Blasterz Manager V1.18](Nitroplus-Blasterz/) is also available (experimental text and texture manager). See [Releases](../../releases) for other published packages when available. Listed projects are not necessarily available yet. Always read the release notes and back up original game files. These are unofficial fan projects.
+**Standalone translations:** Onechanbara Z2: Chaos V1.0 and Dead or Alive 5 Last Round V5.2 Experimental. No manager, Python or modloader required.
+
+See [Releases](https://github.com/saladacommorango-boop/my-game-managers/releases) for downloads and compatibility notes. Always back up the original game files. These are unofficial community projects.
