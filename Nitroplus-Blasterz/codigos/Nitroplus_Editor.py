@@ -14,6 +14,7 @@ import nitro_sources as sources
 import nitro_project as project
 import nitro_installed as installed
 import nitro_export_installer as installer
+import nitro_drag_drop as drag_drop
 
 
 def cli():
@@ -34,6 +35,10 @@ def cli():
     public.add_argument('--saida',required=True,help='Caminho NOVO para ZIP; não sobrescreve')
     public.add_argument('--titulo',default='Nitroplus Blasterz - Tradução Comunitária')
     public.add_argument('--versao',default='1.0')
+    drag = sub.add_parser('drag-drop', help='Gera ZIP com data/ e arquivos completos modificados')
+    drag.add_argument('--data', required=True)
+    drag.add_argument('--csv', required=True)
+    drag.add_argument('--saida', required=True, help='Novo caminho ZIP fora do jogo')
     check = sub.add_parser('verificar', help='Valida originais, CSV opcional')
     check.add_argument('--data',required=True)
     check.add_argument('--csv')
@@ -65,6 +70,13 @@ def cli():
         trans, notes, erase = core.read_csv(args.csv,en,jp)
         info = installer.export_installer(base,en,jp,trans,erase,args.saida,args.titulo,args.versao)
         print('Instalador diferencial criado:',info)
+    elif args.command == 'drag-drop':
+        trans, notes, erase = core.read_csv(args.csv, en, jp)
+        info = drag_drop.export_zip(args.saida, text_source=base, en=en, jp=jp,
+                                    translations=trans, erasures=erase)
+        print('ZIP Drag and Drop criado:', info['saida'])
+        print('Arquivos:', *info['arquivos'], sep='\n')
+        print('Avisos:', len(info['avisos']))
     elif args.command == 'gerar':
         trans, notes, erase = core.read_csv(args.csv,en,jp)
         manifest=core.create_outputs(base,args.saida,en,jp,trans,erase,make_fonts=not args.sem_fontes)
@@ -80,7 +92,7 @@ def gui():
     from tkinter import font as tkfont
 
     root=tk.Tk()
-    root.title('Nitroplus Blasterz - Gerenciador V1.17')
+    root.title('Nitroplus Blasterz - Gerenciador V1.18')
     root.geometry('{}x{}'.format(min(1180,root.winfo_screenwidth()-50), min(740,root.winfo_screenheight()-85)))
     root.minsize(940,650)
     tabs=ttk.Notebook(root)
@@ -538,6 +550,69 @@ def gui():
                 'Teste o instalador em um jogo original antes de publicar.\n{}'.format(
                     result['tamanho'],result['registros_modificados'],result['avisos'],out))
         except Exception as exc:messagebox.showerror('Exportação interrompida',str(exc))
+
+    def export_drag_drop():
+        # Um único ZIP pode reunir as alterações de texto/fontes e de texturas.
+        if not texture_tab.ready():
+            return
+        if en is not None:
+            try:
+                save_current()
+            except Exception as exc:
+                return messagebox.showerror('Texto inválido', str(exc))
+        has_text = en is not None and bool(translations or erasures)
+        has_texture = bool(texture_tab.edits)
+        if not has_text and not has_texture:
+            return messagebox.showwarning('Sem alterações', 'Edite ou importe textos ou texturas primeiro.')
+        include_text, include_texture = has_text, has_texture
+        if has_text and has_texture:
+            choice = messagebox.askyesnocancel(
+                'Incluir texturas?',
+                'SIM: textos, fontes e texturas.\nNÃO: somente textos e fontes.\n'
+                'CANCELAR: não exportar. Para somente texturas, use a opção abaixo.',
+                parent=root)
+            if choice is None:
+                return
+            include_texture = choice
+        _write_drag_zip(include_text, include_texture)
+
+    def export_drag_textures():
+        if not texture_tab.ready():
+            return
+        if not texture_tab.edits:
+            return messagebox.showwarning('Sem alterações', 'Edite ou importe texturas primeiro.')
+        _write_drag_zip(False, True)
+
+    def _write_drag_zip(include_text, include_texture):
+        out = filedialog.asksaveasfilename(
+            parent=root, title='Salvar mod Drag and Drop', defaultextension='.zip',
+            filetypes=[('ZIP', '*.zip')], initialfile='Nitroplus_Mod_Drag_Drop.zip')
+        if not out:
+            return
+        if not messagebox.askyesno('Exportar arquivos completos',
+            'O ZIP terá somente arquivos modificados dentro de data/.\n'
+            'Nenhum arquivo será instalado no jogo.\n'
+            'Faça backup antes de copiar manualmente.\n\nExportar?', parent=root):
+            return
+        try:
+            result = drag_drop.export_zip(
+                out, text_source=base if include_text else None, en=en, jp=jp,
+                translations=translations, erasures=erasures,
+                texture_source=texture_tab.source if include_texture else None,
+                edits=dict(texture_tab.edits) if include_texture else None,
+                hashes=dict(texture_tab.hashes) if include_texture else None)
+            messagebox.showinfo('ZIP verificado',
+                'Arquivos modificados: {}\nAvisos de texto: {}\n\n{}\n\n'
+                'Extraia na pasta principal do jogo (mescle a pasta data). '
+                'Nada foi instalado. Faça backup antes. Confira no jogo quando possível.'
+                .format(len(result['arquivos']), len(result['avisos']), result['saida']))
+        except Exception as exc:
+            messagebox.showerror('Exportação interrompida', str(exc))
+
+    export_bar = ttk.Frame(root)
+    export_bar.pack(fill='x', padx=10, pady=5, before=tabs)
+    ttk.Button(export_bar, text='Exportar mod Drag and Drop (ZIP)', command=export_drag_drop).pack(side='left', padx=(0, 8))
+    ttk.Button(export_bar, text='Drag and Drop: somente texturas', command=export_drag_textures).pack(side='left')
 
     def install_in_game():
         nonlocal base

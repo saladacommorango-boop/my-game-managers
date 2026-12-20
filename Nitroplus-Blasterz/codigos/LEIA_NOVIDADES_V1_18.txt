@@ -1,0 +1,3 @@
+V1.18 — Exportar mod Drag and Drop
+
+Novo botão na barra superior: exporta ZIP com data/ e somente arquivos completos modificados. Textos/fontes e texturas compatíveis podem ser reunidos; há botão de somente texturas. Extraia na raiz do jogo depois de fazer backup. Não modifica o jogo automaticamente. Mantém instalador diferencial e geração de arquivos anteriores. Atlas e contêineres novos continuam apenas leitura. Testes sintéticos passaram; não testado no jogo.

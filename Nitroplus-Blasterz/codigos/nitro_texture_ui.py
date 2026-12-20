@@ -83,7 +83,10 @@ class TextureTab(ttk.Frame):
         if not self.ready() or not self.can_discard():return
         p=filedialog.askdirectory(parent=self,title='Selecione a pasta que contem os recursos (data)')
         if not p:return
-        self.stop_play();self.source=Path(p).resolve();self.folder.set(str(self.source));self.rows=[];self.edits={};self.hashes={};self.dirty=False;self.project_path=None;self.clear_file();self.refresh()
+        self.stop_play();self.source=Path(p).resolve()
+        if (self.source / "data").is_dir() and self.source.name.casefold() != "data":
+            self.source = self.source / "data"
+        self.folder.set(str(self.source));self.rows=[];self.edits={};self.hashes={};self.dirty=False;self.project_path=None;self.clear_file();self.refresh()
         self.busy=True;self.stop.clear();self.status.set('Catalogando cabecalhos; nenhuma imagem sera gravada...')
         def work():
             try: self.events.put(('catalog',nt.catalog(self.source,self.stop,lambda n:self.events.put(('progress',f'{n} arquivos catalogados (sem extracao)')))))

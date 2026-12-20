@@ -1,8 +1,12 @@
-# Nitroplus Blasterz: Heroines Infinite Duel — Gerenciador V1.17
+# Nitroplus Blasterz: Heroines Infinite Duel — Gerenciador V1.18
 
 Ferramenta comunitária para edição de textos e exploração de texturas do jogo para PC (Steam). **Experimental:** os formatos são parcialmente conhecidos.
 
-[Baixar V1.17](downloads/Nitroplus_Blasterz_Gerenciador_V1_17.zip) · [SHA-256](downloads/SHA256.txt) · [Código-fonte](codigos/) · [Guia técnico](codigos/GUIA_TECNICO.md)
+[Baixar V1.18](downloads/Nitroplus_Blasterz_Gerenciador_V1_18.zip) · [SHA-256](downloads/SHA256.txt) · [Código-fonte](codigos/) · [Guia técnico](codigos/GUIA_TECNICO.md)
+
+## Novidade V1.18
+- Exportação **Drag and Drop (ZIP)** com arquivos completos efetivamente modificados, em `data/`, preservando os caminhos relativos. Pode reunir textos/fontes e texturas compatíveis, ou exportar somente texturas. Não instala nada nem exige modloader.
+- Extraia na pasta principal do jogo, mescle `data/` e faça backup antes de substituir. O instalador diferencial permanece disponível.
 
 ## Funcionalidades
 - Editor JP/EN/PT-BR, com 4.192 registros nas três seções conhecidas, filtros, prévia estimada e exportação CSV.
@@ -25,7 +29,7 @@ Não inclui o jogo, seus arquivos originais nem o patch da tradução 1.0. O mod
 - Os originais de texto/fontes são verificados por SHA-256; outras versões podem ser recusadas.
 - Atlas, regiões e novos contêineres são somente leitura; sprites de combate ainda não confirmados.
 - A associação automática de paletas é heurística. Não há suporte universal a texturas ou aumento de resolução.
-- Testes sintéticos dos três módulos de textura/exploração e compilação Python passaram nesta publicação. O funcionamento em Windows e no jogo não foi revalidado.
+- Testes sintéticos de texturas/exploração, ZIP Drag and Drop e compilação Python passaram nesta publicação. A exportação TDF/BMF foi verificada por contrato simulado no novo teste, sem arquivos proprietários reais. O funcionamento em Windows e no jogo não foi revalidado.
 
 ## Créditos
 GK / Gkariel Mods. Código sob a licença MIT incluída. O jogo e seus recursos pertencem aos respectivos titulares. Projeto independente, sem afiliação oficial.
