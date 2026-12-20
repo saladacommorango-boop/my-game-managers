@@ -1,10 +1,10 @@
-# Guia técnico — BBCF V006 Beta
+# Guia técnico — BBCF V007 Beta
 
-Este documento serve para que outro programador consiga entender, testar e continuar o gerenciador. A versão publicada mantém a lógica da V006; o Python foi reformatado e recebeu docstrings explicativas. Não foram incluídos arquivos, textos ou traduções do jogo.
+Este documento serve para que outro programador consiga entender, testar e continuar o gerenciador. A V007 preserva a edição da V006 e acrescenta geração opcional de glifos PT-BR. Não foram incluídos arquivos, textos ou traduções do jogo.
 
 ## Ambiente e execução
 
-- Python 3.10 ou posterior; Tkinter para a GUI; nenhum pacote pip obrigatório.
+- Python 3.10 ou posterior; Tkinter para a GUI; NumPy e Pillow opcionais para fontes.
 - Execute `python gerenciador.py` ou `ABRIR_GERENCIADOR.bat` na pasta dos códigos.
 - **Não execute Python com `-O`**: parte das verificações do leitor binário utiliza `assert`.
 - A interface trabalha offline. A instalação gerada usa PowerShell no Windows.
@@ -44,7 +44,7 @@ A UI usa `UnifiedProject`, derivado de `Project`. Há alguns comandos legados no
 
 Cada registro contém `id`, `eng`, `jpn`, `ptbr`, `status`, `classe`, `acao`, `tipo`, `prioridade`, `fonte` e `revisao`. A chave lógica é **(arquivo, ID)**, porque IDs podem repetir em arquivos distintos. A saída efetiva é `ptbr` se preenchido; senão, `eng`. O CSV UTF-8 com BOM usa esses campos. A importação confere ID e referências; um lote inválido é rejeitado antes de aplicar alterações. Células vazias não apagam traduções.
 
-Um `.bbcfproj` é um ZIP (esquema 4) com `manifest.json`, `BASE/` (bytes de origem), `CSV/` (registros) e `FONTREF/` (referências ABC quando necessárias). O gerenciador guarda o SHA-256 da base. Não distribua projetos que contenham os arquivos originais do jogo.
+Um `.bbcfproj` é um ZIP (esquema 5) com `manifest.json`, `BASE/` (bytes de origem), `CSV/` (registros) e `FONTREF/` (referências ABC quando necessárias), `GLOBALFONT/` (par original de menu), `FONTBR_ABC/` e `FONTBR_HIP/` (cópias geradas). O gerenciador guarda o SHA-256 da base. Não distribua projetos que contenham os arquivos originais do jogo.
 
 ## Formatos binários suportados (observações empíricas)
 
@@ -70,7 +70,7 @@ Um `.bbcfproj` é um ZIP (esquema 4) com `manifest.json`, `BASE/` (bytes de orig
 
 ### Fontes
 
-ABC é consultado exclusivamente para mapear glifos e estimar larguras. HIP, textura, fonte e executável **não são alterados**. A fonte ABC pode estar embutida no PAC ou associada ao IDLIST. A ausência de glifos impede novas edições, em vez de substituir caracteres silenciosamente.
+O módulo font_ptbr.py interpreta ABC/HIP e cria exclusivamente glifos ausentes do alfabeto PT-BR em regiões vazias, rasterizados a partir de Arial, Segoe UI ou DejaVu Sans instalada localmente. Confere índices e pixels originais, releitura RLE e preservação de métricas existentes. Fontes PAC são inseridas no próprio PAC; fontes de menus ABC/HIP são arquivos separados com hashes de origem. A geração é explícita pela GUI; nenhum original é escrito. Atlas sem espaço e formatos incompatíveis são recusados. Não é editor de texturas geral.
 
 ## Proteções e exportação
 
@@ -87,6 +87,7 @@ Os testes históricos exigem dois ZIPs locais: um com a tradução V132 e outro 
 python -m compileall .
 python test_manager.py caminho/patch_v132.zip caminho/originais.zip
 python test_navigation.py caminho/patch_v132.zip caminho/originais.zip
+python test_font_ptbr.py caminho/originais.zip
 ```
 
 Os relatórios JSON incluídos registram os resultados offline. Para investigar incompatibilidades, salve o diagnóstico pela GUI. Não confunda testes estruturais com testes de renderização ou execução.
@@ -101,4 +102,4 @@ Os relatórios JSON incluídos registram os resultados offline. Para investigar 
 6. Avaliar migração segura de traduções quando IDs/referências mudam, sem forçar importação incompatível.
 7. Separar rotinas legadas de CLI e modelo-base após garantir regressões.
 
-Não considere o gerenciador concluído. O objetivo é facilitar colaboração e tornar a edição de textos mais segura, sem adicionar edição de texturas.
+Não considere o gerenciador concluído. O objetivo é facilitar colaboração e tornar a edição de textos mais segura, sem adicionar edição geral de texturas.

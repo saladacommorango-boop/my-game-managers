@@ -53,6 +53,7 @@ O JP começa oculto e pode ser exibido quando necessário."""
         self.make_menu('Projeto', [('Abrir projeto…', self.open_project), ('Ler pasta do jogo…', self.new_folder), ('Ler ZIP de arquivos originais…', self.new_zip), ('Salvar projeto', self.save), ('Salvar como…', lambda: self.save(True)), ('Fechar projeto', self.close_project), ('Sair', self.quit)])
         self.make_menu('Importar', [('CSV individual…', self.import_csv), ('Pasta de CSVs…', self.import_folder), ('ZIP de CSVs…', self.import_zip), ('Arquivo traduzido para o selecionado…', self.import_pac)])
         self.make_menu('Exportar', [('CSV atual…', self.export_csv), ('Todos os CSVs (ZIP)…', self.export_csv_zip), ('Arquivo atual…', self.export_pac), ('Mod manual (ZIP)…', self.export_patch), ('Criar instalador (ZIP)…', self.export_installer)])
+        self.make_menu('Fontes PT-BR', [('Gerar fontes PT-BR', self.generate_ptbr), ('Auditoria de glifos', self.audit)])
         self.make_menu('Validação', [('Auditoria de glifos', self.audit), ('Inventário da leitura', self.show_inventory), ('Salvar diagnóstico da leitura…', self.export_inventory)])
         self.make_menu('Ajuda', [('Glossário do projeto', self.glossary), ('Sobre / segurança', self.about)])
         top = ttk.Frame(root, padding=(12, 9))
@@ -728,6 +729,19 @@ O JP começa oculto e pode ser exibido quando necessário."""
         t.insert('1.0', text)
         t.config(state='disabled')
 
+    def generate_ptbr(self):
+        if not self.require():
+            return
+        if not mb.askyesno('Gerar fontes PT-BR', 'Gerar somente letras e acentos PT-BR ausentes? As fontes serão incluídas no próximo mod ZIP. Nenhum arquivo instalado será alterado.'):
+            return
+        def action():
+            result=self.p.generate_ptbr()
+            self.dirty=True
+            self.update_summary()
+            self.refresh_list()
+            self.report('Fontes PT-BR', '\n'.join(k+' | '+v for k,v in result) or 'Nenhuma fonte precisa de glifos adicionais.')
+        self.run(action)
+
     def audit(self):
         if not self.require():
             return
@@ -754,7 +768,7 @@ O JP começa oculto e pode ser exibido quando necessário."""
             self.report('Glossário do projeto', '\n\n'.join((n + '\n' + b.decode('utf-8-sig', errors='replace') for n, b in sorted(self.p.glossary.items()))))
 
     def about(self):
-        mb.showinfo('Gerenciador BBCF ' + VERSION, 'Edição local, sem rede ou serviços externos.\nReferências JP/EN somente leitura.\nCSV UTF-8 com BOM; exportação validada.\nTextos ATF e IDLIST. Fontes e demais recursos permanecem intactos.\nNunca aplique um patch sem backup.\nBase V076: caminhos HISTORIA são etiquetas, não uma instalação confirmada.')
+        mb.showinfo('Gerenciador BBCF ' + VERSION, 'Edição local, sem rede ou serviços externos.\nReferências JP/EN somente leitura.\nCSV UTF-8 com BOM; exportação validada.\nTextos ATF e IDLIST. Fontes PT-BR opcionais; demais recursos permanecem intactos.\nNunca aplique um patch sem backup.\nBase V076: caminhos HISTORIA são etiquetas, não uma instalação confirmada.')
 
 def main():
     """Ponto de entrada gráfico e opções de auditoria/exportação na linha de comando."""

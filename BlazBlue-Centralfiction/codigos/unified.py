@@ -8,12 +8,12 @@ import json, zipfile, hashlib, struct, zlib
 from pathlib import Path, PurePosixPath
 from manager_core import Project, Document, IdListDocument, document_map, classify, csv_read, csv_write, write_zip, safe_name
 from bbcf_text import textmap, atf_member
-VERSION = 'V006 Beta'
+VERSION = 'V007 Beta'
 LANGS = {'eng', 'jpn', 'kor', 'chn', 'cht', 'chinese', 'japanese', 'korean', 'fre', 'fra', 'ger', 'deu', 'spa', 'ita', 'rus'}
 
 def candidate(n):
     """Seleciona extensões conhecidas para inventário, sem lista fixa de nomes de PAC."""
-    return n.casefold().endswith(('.pac', '_idlist.txt', '_glyph.abc', '.atf'))
+    return n.casefold().endswith(('.pac', '_idlist.txt', '_glyph.abc', '_glyph.hip', '.atf'))
 
 def locale(n):
     """Identifica o idioma a partir do caminho ou prefixo do IDLIST."""
@@ -104,6 +104,7 @@ class UnifiedProject(Project):
         super().__init__(docs, title, glossary, source, source_paths)
         self.originals = {d.output: sha(d.base) for d in docs}
         self.inventory = []
+        self.global_fonts = {}
         if originals is not None:
             for d in docs:
                 if originals.get(d.output) != self.originals[d.output]:
@@ -134,7 +135,7 @@ DCC e receitas são somente leitura."""
                 lang = locale(n)
                 item = {'arquivo': n, 'idioma': lang, 'estado': '', 'registros': 0, 'detalhes': ''}
                 inventory.append(item)
-                if n.casefold().endswith('_glyph.abc'):
+                if n.casefold().endswith(('_glyph.abc', '_glyph.hip')):
                     item['estado'] = 'FONTE_REFERENCIA'
                     continue
                 if n.casefold().endswith('.atf'):
@@ -193,12 +194,23 @@ DCC e receitas são somente leitura."""
             raise ValueError('Nenhum texto reconhecido na pasta data. Verifique a instalação.')
         obj = cls(docs, 'Projeto - ' + p.name, source=str(p), source_paths=[str(p)] if p.is_file() else [])
         obj.inventory = inventory
+        # Preserve original ABC/HIP for menu font export and installer hashes.
+        with zipfile.ZipFile(p) if p.is_file() else _Null() as z:
+            for d in docs:
+                if not isinstance(d, IdListDocument):
+                    continue
+                ap = d.output.casefold().replace('_idlist.txt', '_glyph.abc')
+                hp = ap[:-3] + 'hip'
+                if ap in look and hp in look:
+                    paths = (look[ap], look[hp])
+                    obj.global_fonts[d.key] = (paths, tuple(read(n) for n in paths))
+                    obj.originals.update({n:sha(b) for n,b in zip(*obj.global_fonts[d.key])})
         return (obj, skip)
 
     def save(self, path):
         """Persiste manifest.json, bases, CSVs e referências de fonte num .bbcfproj (ZIP)."""
         self.guard_output(path)
-        m = {'schema': 4, 'title': self.title, 'source': self.source, 'source_paths': sorted(self.source_paths), 'originals': self.originals, 'inventory': self.inventory, 'docs': [{'key': d.key, 'output': d.output} for d in self.docs.values()]}
+        m = {'schema': 5, 'global_fonts': {k: list(v[0]) for k,v in self.global_fonts.items()}, 'title': self.title, 'source': self.source, 'source_paths': sorted(self.source_paths), 'originals': self.originals, 'inventory': self.inventory, 'docs': [{'key': d.key, 'output': d.output} for d in self.docs.values()]}
 
         def items():
             yield ('manifest.json', json.dumps(m, ensure_ascii=False, indent=2).encode())
@@ -207,6 +219,13 @@ DCC e receitas são somente leitura."""
                 yield ('CSV/' + str(PurePosixPath(d.key).with_suffix('.csv')), csv_write(d.rows))
                 if isinstance(d, IdListDocument) and d.font_blob:
                     yield ('FONTREF/' + d.key, d.font_blob)
+                patch = getattr(d, 'font_patch', None)
+                if patch:
+                    yield ('FONTBR_ABC/' + d.key, patch[0])
+                    yield ('FONTBR_HIP/' + d.key, patch[1])
+            for paths, originals in self.global_fonts.values():
+                for n, b in zip(paths, originals):
+                    yield ('GLOBALFONT/' + n, b)
             for n, b in self.glossary.items():
                 yield ('GLOSSARIO/' + safe_name(n), b)
         write_zip(path, items())
@@ -219,7 +238,7 @@ Não descarta silenciosamente alterações de textura."""
             if len(set(z.namelist())) != len(z.namelist()):
                 raise ValueError('Arquivo de projeto duplicado.')
             m = json.loads(z.read('manifest.json'))
-            if m['schema'] not in (1, 2, 3, 4):
+            if m['schema'] not in (1, 2, 3, 4, 5):
                 raise ValueError('Versão incompatível.')
             if m.get('assets'):
                 raise ValueError('Projeto anterior contém alterações de texturas. Use a V002 para preservá-las ou crie um projeto somente de textos.')
@@ -236,7 +255,61 @@ Não descarta silenciosamente alterações de textura."""
             gloss = {n[len('GLOSSARIO/'):]: z.read(n) for n in z.namelist() if n.startswith('GLOSSARIO/') and (not n.endswith('/'))}
             obj = cls(docs, m['title'], gloss, m.get('source'), m.get('source_paths', []), m.get('originals'))
             obj.inventory = m.get('inventory', [])
+            for k, paths in m.get('global_fonts', {}).items():
+                d = obj.docs[k]
+                if not isinstance(d, IdListDocument) or len(paths)!=2 or [n.casefold() for n in paths] != [d.output.casefold().replace('_idlist.txt','_glyph.abc'), d.output.casefold().replace('_idlist.txt','_glyph.hip')]:
+                    raise ValueError('Referência de fontes de menu inválida.')
+                paths=tuple(safe_name(n) for n in paths)
+                raw=tuple(z.read('GLOBALFONT/'+n) for n in paths)
+                if raw[0]!=d.font_blob or any(m['originals'].get(n)!=sha(b) for n,b in zip(paths,raw)):
+                    raise ValueError('Fontes originais de menu incompatíveis.')
+                obj.global_fonts[k]=(paths,raw)
+                obj.originals.update({n:sha(b) for n,b in zip(paths,raw)})
+            from bbcf_text import unpack_pac
+            for d in docs:
+                ap,hp='FONTBR_ABC/'+d.key,'FONTBR_HIP/'+d.key
+                if ap in z.namelist() or hp in z.namelist():
+                    from font_ptbr import verify_extension
+                    if obj._font_protected(d):
+                        raise ValueError('Fonte de arquivo protegido.')
+                    old=obj._font_original(d)
+                    new=(z.read(ap),z.read(hp))
+                    verify_extension(*old,*new)
+                    d.font_patch=new
+                    d.refresh_font()
             return obj
+
+    @staticmethod
+    def _font_protected(d):
+        return d.output.casefold().endswith(('/dcc_text1.pac','/challengecomborecipe.pac'))
+
+    def _font_original(self, d):
+        if isinstance(d, IdListDocument):
+            if d.key not in self.global_fonts:
+                raise ValueError('HIP original do menu não está no projeto. Reabra a pasta original completa.')
+            return self.global_fonts[d.key][1]
+        from bbcf_text import unpack_pac
+        members=unpack_pac(d.base)[2]
+        return members['font.abc'][1],members['font.hip'][1]
+
+    def generate_ptbr(self):
+        """Gera somente o alfabeto brasileiro em cópias, sem alterar as bases."""
+        from font_ptbr import generate, verify_extension
+        result=[]
+        for d in self.docs.values():
+            if self._font_protected(d) or not d.missing_alphabet():
+                continue
+            try:
+                old=self._font_original(d)
+                a,h,added=generate(*old)
+                if added:
+                    verify_extension(*old,a,h)
+                    d.font_patch=(a,h)
+                    d.refresh_font()
+                result.append((d.key, 'Adicionados: '+added))
+            except Exception as e:
+                result.append((d.key, 'NÃO GERADO: '+str(e)))
+        return result
 
     def mod_files(self):
         """Constrói somente os arquivos alterados, com seus caminhos data/... originais.
@@ -250,6 +323,11 @@ Bloqueia DCC e receitas de desafio."""
             patched = d.build()
             if sha(patched) != self.originals[d.output]:
                 result[d.output] = patched
+            if isinstance(d, IdListDocument) and getattr(d,'font_patch',None):
+                paths, old = self.global_fonts[d.key]
+                for n,b in zip(paths,d.font_patch):
+                    if sha(b)!=self.originals[n]:
+                        result[n]=b
         for p in result:
             safe_name(p)
             if not p.lower().startswith('data/'):
@@ -281,6 +359,8 @@ O manifesto contém hashes originais e modificados; não é ModLoad."""
     def export_pac(self, path, key):
         if self.docs[key].output.lower().endswith(('/dcc_text1.pac', '/challengecomborecipe.pac')):
             raise ValueError('Arquivo de comandos/DCC protegido; não exportado.')
+        if isinstance(self.docs[key], IdListDocument) and getattr(self.docs[key], 'font_patch', None):
+            raise ValueError('Menus com fontes PT-BR: use Criar mod ZIP para incluir ABC/HIP juntos.')
         super().export_pac(path, key)
 
 class _Null:

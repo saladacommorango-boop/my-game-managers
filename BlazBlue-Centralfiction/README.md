@@ -1,8 +1,8 @@
-# BlazBlue: Centralfiction — Gerenciador de textos V006 Beta
+# BlazBlue: Centralfiction — Gerenciador de textos V007 Beta
 
 **Versão experimental, em desenvolvimento.** Ferramenta independente para editar textos da versão PC/Steam usando os arquivos da própria instalação. Não é a tradução PT-BR nem um ModLoad.
 
-**[Baixar o gerenciador V006 Beta (ZIP)](downloads/BBCF_Gerenciador_V006_Beta.zip)** · **[Código-fonte comentado](codigos/)** · **[Guia para desenvolvedores](codigos/GUIA_TECNICO.md)**
+**[Baixar o gerenciador V007 Beta (ZIP)](downloads/BBCF_Gerenciador_V007_Beta.zip)** · **[Código-fonte comentado](codigos/)** · **[Guia para desenvolvedores](codigos/GUIA_TECNICO.md)**
 
 ## Como usar
 
@@ -14,13 +14,17 @@
 6. Salve o projeto separadamente. **Criar mod ZIP** gera os arquivos originais modificados em seus caminhos `data/...`, para drag-and-drop. **Exportar arquivo** gera um único arquivo. **Criar instalador** gera um ZIP com scripts de backup/restauração.
 7. Feche o jogo, faça backup e teste no idioma inglês.
 
-O japonês é referência por ID, sem duplicar registros. O filtro inicial oculta textos japoneses, mistos, códigos e nomes protegidos; **Status > Todos** revela todos os registros. Texturas e fontes não são editadas. O programa usa a biblioteca padrão do Python.
+O japonês é referência por ID, sem duplicar registros. O filtro inicial oculta textos japoneses, mistos, códigos e nomes protegidos; **Status > Todos** revela todos os registros. Texturas gerais não são editadas. A V007 acrescenta geração opcional de fontes PT-BR (NumPy/Pillow).
+
+## Fontes PT-BR (V007)
+
+Execute INSTALAR_DEPENDENCIAS_FONTES.bat, leia a pasta original completa e acesse **Fontes PT-BR > Gerar fontes PT-BR** antes de editar. Os glifos ausentes do alfabeto brasileiro são acrescentados em cópias ABC/HIP e incluídos no mod ZIP (inclusive menus). Usa Arial, Segoe UI ou DejaVu Sans local; não inclui fontes do jogo. DCC e receitas permanecem protegidos. O desenho dos novos glifos pode diferir; não validado no jogo.
 
 ## Compatibilidade e limitações
 
 - PACs FPAC/DFASFPAC com ATF compatível e arquivos `*_idlist.txt` (menus).
 - Não implementa todos os formatos do jogo: LMD, CSV internos, ATF avulso e variantes desconhecidas são inventariados, mas não editados.
-- DCC e receitas de desafios são protegidos. Glifos novos ausentes da fonte podem impedir a edição. A estimativa de largura não garante que o texto caiba em todas as caixas.
+- DCC e receitas de desafios são protegidos. Glifos ausentes fora do preset ou em fontes incompatíveis continuam bloqueados. A estimativa de largura não garante que o texto caiba em todas as caixas.
 - Testes offline realizados nas amostras originais recuperadas e na tradução V132. A interface Windows, instalador PowerShell e compatibilidade com instalação Steam completa **não foram validados integralmente**. Não existe garantia de funcionamento em futuras atualizações.
 - Se o gerenciador ler poucos arquivos, exporte **Validação > Salvar diagnóstico da leitura**. Esse diagnóstico não inclui diálogos.
 
@@ -34,4 +38,4 @@ Créditos: **GKariel Mods**, com auxílio de IA. BlazBlue pertence aos seus resp
 
 ## English
 
-Experimental **BlazBlue Centralfiction Text Manager** for PC/Steam. It reads your own game files, pairs Japanese references with English IDs, edits text, imports/exports CSV and produces modified original files for manual installation or an optional scripted installer. No ModLoad or bundled game assets. Texture editing is not supported. Python 3.10+ with Tkinter required. This release is incomplete and has only been structurally tested offline. See the Portuguese technical documentation above.
+Experimental **BlazBlue Centralfiction Text Manager** for PC/Steam. It reads your own game files, pairs Japanese references with English IDs, edits text, imports/exports CSV and produces modified original files for manual installation or an optional scripted installer. No ModLoad or bundled game assets. Optional Brazilian Portuguese glyph generation; no general texture editing. Python 3.10+ with Tkinter required. This release is incomplete and has only been structurally tested offline. See the Portuguese technical documentation above.

@@ -9,7 +9,7 @@ from pathlib import Path, PurePosixPath
 from collections import Counter
 from dataclasses import dataclass, field
 from bbcf_text import textmap, unpack_pac, pack_pac, get_atf, edit_atf, font_chars, atf_member
-VERSION = 'V006 Beta'
+VERSION = 'V007 Beta'
 FIELDS = ['id', 'tipo', 'jpn', 'eng', 'ptbr', 'status', 'classe', 'acao', 'prioridade', 'fonte', 'revisao']
 ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÀÂÃÉÊÍÓÔÕÚÜÇáàâãéêíóôõúüç'
 TOKEN = re.compile('\\^[^\\s;^]+;')
@@ -167,7 +167,8 @@ byid e base_map mantêm o vínculo com os IDs originais."""
 
     def refresh_font(self):
         try:
-            self.widths = metrics(self.base)
+            patch = getattr(self, "font_patch", None)
+            self.widths = abc_metrics(patch[0]) if patch else metrics(self.base)
         except (ValueError, AssertionError, struct.error, IndexError, KeyError):
             self.widths = {}
         self.glyphs = set(self.widths)
@@ -271,15 +272,19 @@ Confere todos os IDs e a integridade dos membros não textuais."""
         self.check_export()
         expected = {r['id']: self.effective(r) for r in self.rows}
         changes = {k: v for k, v in expected.items() if v != self.base_map[k]}
-        if not changes:
+        patch = getattr(self, 'font_patch', None)
+        if not changes and not patch:
             return self.base
         member = atf_member(unpack_pac(self.base)[2])
-        b = pack_pac(self.base, {member: edit_atf(get_atf(self.base), changes)})
+        repl = {member: edit_atf(get_atf(self.base), changes)} if changes else {}
+        if patch:
+            repl.update({'font.abc': patch[0], 'font.hip': patch[1]})
+        b = pack_pac(self.base, repl)
         if textmap(b) != expected:
             raise ValueError('Falha de validação ATF.')
         before = unpack_pac(self.base)[2]
         after = unpack_pac(b)[2]
-        if set(before) != set(after) or any((before[k][1] != after[k][1] for k in before if k != member)):
+        if set(before) != set(after) or any((before[k][1] != after[k][1] for k in before if k not in repl)):
             raise ValueError('Membro não textual foi alterado.')
         return b
 
@@ -326,7 +331,8 @@ class IdListDocument(Document):
 
     def refresh_font(self):
         try:
-            self.widths = abc_metrics(self.font_blob) if self.font_blob else {}
+            patch = getattr(self, "font_patch", None)
+            self.widths = abc_metrics(patch[0] if patch else self.font_blob) if (patch or self.font_blob) else {}
         except (ValueError, AssertionError, struct.error, IndexError, KeyError):
             self.widths = {}
         self.glyphs = set(self.widths)

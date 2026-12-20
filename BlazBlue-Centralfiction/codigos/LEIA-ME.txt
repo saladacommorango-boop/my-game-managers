@@ -1,4 +1,4 @@
-BLAZBLUE CENTRALFICTION — GERENCIADOR V006 BETA
+BLAZBLUE CENTRALFICTION — GERENCIADOR V007 BETA
 Editor de textos e criador de mods — navegação por categorias e filtro de textos úteis
 Desenvolvimento: GKariel, com auxílio de IA.
 Programa independente, sem afiliação à Arc System Works.
@@ -7,7 +7,8 @@ INICIAR (WINDOWS)
 1. Extraia este ZIP fora da instalação do jogo.
 2. Instale Python 3.10 ou superior com Tcl/Tk, se necessário.
 3. Execute ABRIR_GERENCIADOR.bat.
-Sem bibliotecas de terceiros. Não são incluídos arquivos do jogo.
+Para gerar fontes, execute INSTALAR_DEPENDENCIAS_FONTES.bat.
+A edição sem geração continua usando a biblioteca padrão. Não inclui arquivos do jogo.
 
 LER O JOGO ORIGINAL
 Projeto > Ler pasta do jogo: escolha a pasta que contém data (ou data).
@@ -35,14 +36,18 @@ O dcc_text1.pac é lido e permanece bloqueado por histórico de crash.
 ChallengeComboRecipe.pac é lido e bloqueado por conter códigos de receitas.
 CommandViewer.pac (CSV estruturais) e library.pac (LMD) são catalogados,
 mas ainda não editados. ATF avulso também não é editado nesta versão.
-Fontes e texturas não são alteradas. A fonte ABC é lida exclusivamente
-para validar glifos e estimar larguras; se estiver ausente/incompatível,
-os textos permanecem consultáveis, mas bloqueados para edição.
+Fontes PT-BR: abra Fontes PT-BR > Gerar fontes PT-BR antes de editar.
+Amplia fontes ABC/HIP compatíveis em memória, somente caracteres do alfabeto
+brasileiro. Inclui fontes modificadas ao criar o mod ZIP. As fontes originais
+não são sobrescritas, DCC e receitas não são alterados. Para menus, precisa
+do par eng_glyph.abc/hip original. Use Criar mod ZIP, não exportar TXT isolado.
+Os novos glifos são rasterizados com fonte local (Arial/Segoe UI/DejaVu Sans),
+logo a aparência pode diferir; não houve teste no jogo. Texturas gerais não são editadas.
 Projetos V001/V002/V003 de texto são aceitos quando compatíveis;
 projetos com alterações de texturas/fontes incorporadas podem ser recusados.
 
 EDITAR
-A V006 abre em Todos os textos, com o filtro Textos para editar ativo.
+A V007 abre em Todos os textos, com o filtro Textos para editar ativo.
 Na coluna esquerda, clique na categoria: Menus, História principal,
 Histórias secundárias, Arcade Ato 1, Ato 2, Ato 3, Tutoriais, Desafios,
 Glossário, Galeria, Vitórias, títulos, loja, lobby etc.

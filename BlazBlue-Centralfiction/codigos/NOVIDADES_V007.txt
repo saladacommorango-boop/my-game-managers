@@ -1,0 +1,10 @@
+V007 BETA — FONTES PT-BR
+
+1. Instale dependências opcionais para fontes.
+2. Leia originais completos.
+3. Menu Fontes PT-BR > Gerar fontes PT-BR.
+4. Edite e crie mod ZIP; fontes ABC/HIP geradas são incluídas automaticamente.
+
+Geração validada em 14 PACs originais e teste de menu com HIP simulado.
+Fontes novas usam fonte local, podem diferir visualmente. Sem teste no jogo.
+DCC e receitas protegidos. Não inclui fontes ou arquivos do jogo.
