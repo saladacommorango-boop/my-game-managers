@@ -1,0 +1,50 @@
+NITROPLUS BLASTERZ — GERENCIADOR V1.14 EXPERIMENTAL
+
+A versão V1.13 de tradução continua disponível na primeira aba. Seus formatos
+CSV, .ntproj e instalador diferencial de texto/fontes foram preservados.
+Nenhum arquivo original do jogo foi incluído no ZIP.
+
+NOVA ABA: TEXTURAS E ANIMAÇÕES
+1. Se necessário, execute INSTALAR_DEPENDENCIAS.bat uma vez (Pillow).
+2. Abra INICIAR_EDITOR.bat e a aba Texturas e animacoes.
+3. Selecione a pasta data do jogo. O programa cataloga os arquivos SEM
+   extrair todas as imagens. Use os filtros e a busca pelo nome original.
+4. Clique em um arquivo para listar os recursos conhecidos. Selecione um
+   quadro para visualizar. Use Ctrl/Shift para selecionar vários quadros.
+5. Exporte a seleção ou somente o arquivo selecionado. A opção Original
+   na prévia também controla a exportação. PNG conserva a transparência.
+6. Importe uma substituição PNG/PNG indexado, DDS, BMP etc. para um quadro.
+   As alterações ficam no projeto, não são gravadas no jogo.
+7. Copie imagens de outro quadro ou selecione exatamente dois para trocá-los.
+   IDs, número de quadros e parâmetros originais são mantidos. O FPS é apenas
+   da prévia, NÃO altera os tempos do jogo.
+8. Salve projeto .nttex, separado do .ntproj de tradução. Ele contém somente
+   imagens das substituições e referências aos originais por SHA-256. O projeto
+   deve ser reaberto com a pasta original compatível selecionada.
+9. Gere arquivos modificados em pasta separada. São gerados somente os arquivos
+   que têm substituições. A sessão terá manifesto.json; se falhar, haverá um
+   marcador INCOMPLETO.txt e a sessão não deve ser usada.
+
+LIMITES E CUIDADOS
+- Formato de quadros indexados (130 quadros na amostra real) permite exportar,
+  importar e reconstruir a estrutura. PNG indexado preserva índices e paleta;
+  novas imagens RGBA são quantizadas para até 256 cores, inclusive alpha.
+- Não há suporte à ampliação de resolução dentro do jogo. Importações 2x/4x
+  podem ser guardadas no projeto e visualizadas, mas a geração será bloqueada.
+- Imagens padrão PNG/DDS/BMP identificadas: mesmo tamanho em pixels; para
+  imagens embutidas, mesmo comprimento binário. DDS deve ter cabeçalho idêntico.
+- Arquivos acima de 512 MiB sao apenas catalogados, sem abertura na previa.
+- As texturas DXT com cabeçalho proprietário são marcadas como candidatas,
+  NÃO decodificadas. Os sprites reais de combate ainda não foram identificados.
+- Paletas candidatas e dados de controle permanecem apenas para leitura.
+- Investigar arquivo selecionado procura assinaturas padrão dentro do arquivo;
+  não é um decodificador universal. Não extrai nada para o disco.
+- Não altera hitboxes, coordenadas, tempos, scripts ou quantidade de quadros.
+- Não instala automaticamente texturas e não inclui texturas no instalador
+  diferencial V1.13 de tradução. Para testar, use uma cópia/backup do jogo.
+- Validado por testes binários com amostras reais e sintéticas, além de teste
+  da interface Tk em Linux. Não foi possível testar no Windows ou no jogo.
+
+A compactação do formato conhecido é experimental: a verificação interna de
+cada quadro não prova que o motor aceitará todas as imagens novas. Preserve
+sempre seus originais e teste antes de distribuir qualquer arquivo.

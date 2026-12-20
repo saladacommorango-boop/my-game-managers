@@ -12,12 +12,13 @@ Os projetos serão disponibilizados gradualmente. **Estar nesta lista não signi
 | **Tokyo Necro** | Gerenciador de textos da visual novel | Tradução e ferramentas serão identificadas separadamente nas Releases. |
 | **Demonbane** | Gerenciador de textos da visual novel | Tradução e ferramentas serão identificadas separadamente nas Releases. |
 | **[BlazBlue: Centralfiction](BlazBlue-Centralfiction/)** | Gerenciador de textos | **V006 Beta disponível** — experimental, código-fonte documentado; sem edição de texturas. |
-| **Nitroplus Blasterz: Heroines Infinite Duel** | Gerenciador para o jogo de luta | Funcionalidades e compatibilidade serão informadas na publicação. |
+| **[Nitroplus Blasterz: Heroines Infinite Duel](Nitroplus-Blasterz/)** | Gerenciador de textos e texturas | **V1.17 disponível** — experimental; edição de formatos reconhecidos e atlas somente leitura. |
 | **Dead or Alive 5** | Tradução PT-BR experimental | Versão experimental; limitações e compatibilidade serão documentadas. |
 
 ## Downloads
 
 - **BlazBlue: Centralfiction — V006 Beta:** [ZIP para download](BlazBlue-Centralfiction/downloads/BBCF_Gerenciador_V006_Beta.zip) · [documentação e código](BlazBlue-Centralfiction/).
+- **Nitroplus Blasterz — V1.17:** [ZIP para download](Nitroplus-Blasterz/downloads/Nitroplus_Blasterz_Gerenciador_V1_17.zip) · [documentação e código](Nitroplus-Blasterz/).
 - Acesse também **[Releases](../../releases)** para outros lançamentos, quando disponíveis. Leia as instruções e limitações de cada versão.
 
 ## Instalação e segurança
@@ -44,4 +45,4 @@ Documentação principal em **português brasileiro**. Descrições em inglês p
 
 Planned projects include **Onechanbara Z2: Chaos** (text translation and text manager), **Tokyo Necro** and **Demonbane** (visual novel text managers), **BlazBlue: Centralfiction** (text manager), **Nitroplus Blasterz: Heroines Infinite Duel** (manager), and an **experimental Dead or Alive 5 PT-BR translation**.
 
-**Downloads:** [BlazBlue Centralfiction Text Manager V006 Beta](BlazBlue-Centralfiction/) is available (experimental, documented source). See [Releases](../../releases) for other published packages when available. Listed projects are not necessarily available yet. Always read the release notes and back up original game files. These are unofficial fan projects.
+**Downloads:** [BlazBlue Centralfiction Text Manager V006 Beta](BlazBlue-Centralfiction/) is available (experimental, documented source). [Nitroplus Blasterz Manager V1.17](Nitroplus-Blasterz/) is also available (experimental text and texture manager). See [Releases](../../releases) for other published packages when available. Listed projects are not necessarily available yet. Always read the release notes and back up original game files. These are unofficial fan projects.

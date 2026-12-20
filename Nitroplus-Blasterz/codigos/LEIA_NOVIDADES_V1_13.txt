@@ -1,0 +1,28 @@
+NITROPLUS BLASTERZ — EDITOR V1.13 (EXPERIMENTAL)
+NOVO: EXPORTAÇÃO DE INSTALADOR PÚBLICO DIFERENCIAL
+
+1) Abra INICIAR_EDITOR.bat.
+2) Abra o BACKUP LIMPO e VERIFICADO do Nitroplus Blasterz (texto EN e duas fontes; JP é opcional).
+3) Abra seu CSV/projeto e revise textos no editor.
+4) Clique "Exportar instalador público ZIP".
+5) Informe título/autor, versão e um caminho NOVO para o ZIP.
+6) O resultado terá INSTALAR_PTBR.html, MANIFESTO_1_0.json, três patches .ptbz e LEIA_PRIMEIRO.txt.
+7) Teste o ZIP em uma instalação limpa, com Chrome/Edge, antes de publicar.
+
+O exportador usa operações de cópia/literal NTPD, com gzip e SHA-256.
+Não inclui TDF ou BMF completos, mas contém pequenos fragmentos binários
+necessários às mudanças e referências aos originais por hash. A natureza
+jurídica de cada patch deve ser avaliada pelo publicador; o risco não é zero.
+
+BACKUP/RESTAURAÇÃO: o HTML foi baseado no instalador PT-BR 1.0.4 fornecido
+pelo autor. Exige arquivos originais compatíveis e guarda os originais antes
+de modificar o jogo. Não instale sobre versões modificadas.
+
+USO OPCIONAL POR TERMINAL:
+python Nitroplus_Editor.py instalador --data "PASTA_ORIGINAIS" --csv "TRADUCAO.csv" --saida "MEU_INSTALADOR.zip" --titulo "Minha tradução" --versao "1.0"
+
+VALIDAÇÃO ATUAL: testes sintéticos verificaram a reconstrução de patches,
+manifesto e ZIP. NÃO foi possível testar a interface gráfica no Windows nem
+validar um novo instalador dentro do jogo original nesta sessão.
+
+DISTRIBUIÇÃO: não publique o seu backup dos arquivos originais.

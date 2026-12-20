@@ -1,0 +1,40 @@
+NITROPLUS BLASTERZ - GERENCIADOR V1.16
+EXPLORADOR DE CONTEUDO INTERNO
+
+1. Abra INICIAR_EDITOR.bat (se necessario, execute INSTALAR_DEPENDENCIAS.bat antes).
+2. Entre em Texturas e animacoes, selecione a pasta data do jogo.
+3. Selecione o arquivo e clique em Abrir por dentro (ou clique duas vezes nele).
+4. Abra as setas da arvore para ler secoes, registros e arquivos internos.
+5. Selecione um item para ver sua previa ou dados e hexadecimal.
+6. Use Buscar imagens na regiao para encontrar imagens padrao validas embutidas.
+7. Exporte apenas o item desejado: PNG ou dados brutos BIN, fora da pasta do jogo.
+
+NOVO
+- Leitura sob demanda de secoes Nitro: layout 100/1 com 8 offsets validados.
+- Registros com tamanho fixo, quando a estrutura confere exatamente com as amostras.
+- Paletas candidatas, quadros indexados, PNG, DDS e BMP com previa.
+- Navegacao em entradas ZIP e fluxos completos ZLIB/GZIP.
+- Diretorios de offsets/tamanhos e offsets com sentinela: somente candidatos,
+  nao identificacao confirmada de formatos proprietarios do jogo.
+- Offsets relativos ao arquivo ou ao fluxo descomprimido, tamanho, dados hex.
+- Nenhuma extracao automatica, nenhuma alteracao do jogo.
+- Tradução, instalador diferencial e editor de imagens anteriores preservados.
+
+LIMITES
+- Explorador somente leitura. A edicao dos formatos anteriormente suportados
+  continua na aba original de texturas. Nao ha reinsercao de arquivos internos novos.
+- Os sprites de combate ainda nao foram localizados ou decodificados.
+- O formato proprietario desconhecido permanece binario, sem fingir que e imagem.
+- Limites de 512 MiB por original, 64 MiB por fluxo descomprimido, 12 niveis,
+  10000 entradas por diretorio, 30000 itens por janela e 256 MiB de buffers extras.
+- A busca por imagens reconhece formatos padrao; nao decifra compressao desconhecida.
+- As contagens e nomes de secoes nao confirmam a funcao de cada registro.
+- Testado em Linux; Windows e jogo ainda precisam de validacao local.
+
+TESTES
+python TESTAR_CONTEUDO_INTERNO.py
+python TESTAR_TEXTURAS.py
+Amostras reais: 8 secoes/29 registros, 8 secoes/88 registros, 130 quadros.
+Reconstrucao integral das duas amostras de controle por concatenacao de secoes
+verificada byte a byte. Tres previas do banco de 130 quadros comparadas com V1.15.
+Contêineres aninhados ZIP/zlib/diretorios testados com dados sinteticos.

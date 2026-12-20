@@ -1,0 +1,37 @@
+NITROPLUS BLASTERZ - GERENCIADOR V1.17
+
+NOVO: ATLAS INDEXADOS E REGIOES COLORIDAS
+A V1.16 exibia apenas hexadecimal para arquivos de pixels cujo formato nao
+reconhecia. A V1.17 reconhece a estrutura validada de um atlas LZ de 8 bits
+com dimensoes e diretorio de recursos. A amostra real tem 2048x2048 pixels.
+
+COMO USAR
+1. Execute INICIAR_EDITOR.bat (instale as dependencias antes, se necessario).
+2. Na aba Texturas e animacoes, selecione a pasta data completa e catalogue.
+3. Use o filtro Atlas indexado (ou Candidatos a sprites).
+4. Selecione um arquivo. A previa em cinza mostra os indices dos pixels;
+   quando houver parceiro provavel, os recortes coloridos aparecem primeiro.
+5. O arquivo Controle / paletas associado tambem apresenta os recortes.
+6. Se faltar um parceiro ou houver ambiguidade, use Associar paletas / atlas.
+7. Abra por dentro para navegar pelas regioes, pelo atlas e pelos metadados.
+8. Exporte somente a selecao desejada em PNG, fora da pasta do jogo.
+
+A associacao automatica usa semelhança de nomes, ID e limites dos retangulos.
+Nao e prova definitiva de identidade. Confira a previa; em caso de cores ou
+recortes incorretos, selecione o parceiro manualmente. O cinza representa
+indices, nao as cores originais. As regioes usam as paletas BGRA originais.
+
+LIMITES
+Atlas e regioes sao SOMENTE LEITURA; nao podem ser reinseridos ainda.
+O layout foi confirmado com um atlas real de uma entrada. Bancos com mais
+entradas usam uma extensao estrutural conservadora, ainda nao confirmada
+com amostras reais. Outros formatos permanecem binarios. O atlas da amostra
+real e um cenario; sprites de combate ainda nao foram confirmados.
+Nenhuma imagem e extraida automaticamente para o disco.
+
+TESTES
+TESTAR_ATLAS.py: associacao nos dois sentidos, extracao, limites, offsets,
+bloqueio de escrita e a amostra real com tres recortes de 1020x720, 640x360,
+260x720. TESTAR_CONTEUDO_INTERNO.py e TESTAR_TEXTURAS.py passaram.
+Interface testada via Tk no Linux; Windows e jogo ainda nao testados.
+A aba de traducao e os demais modulos anteriores permanecem preservados.

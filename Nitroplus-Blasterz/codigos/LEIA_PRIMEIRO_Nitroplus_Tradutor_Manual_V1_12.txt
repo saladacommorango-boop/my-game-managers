@@ -1,0 +1,79 @@
+Nitroplus Blasterz — Tradutor Manual
+=======================================================
+
+Versão 1.12 · Revisão humana JP / EN / PT-BR
+Créditos: GK
+
+Ferramenta para consultar o texto japonês e inglês do jogo, criar ou revisar traduções e gerar arquivos para teste. Você pode começar uma tradução própria ou continuar a tradução PT-BR 1.0, sem precisar de pacotes internos de desenvolvimento.
+
+O programa não inclui arquivos do jogo nem o instalador da tradução. É necessário ter uma cópia legítima e compatível do Nitroplus Blasterz para PC, além de Python 3 com Tkinter para executar o editor pelo .bat.
+
+1. Faça o backup ANTES de instalar qualquer tradução
+-------------------------------------------------------
+
+Na pasta de instalação do jogo, entre na pasta data e COPIE os quatro arquivos originais a seguir para uma pasta nova, chamada, por exemplo, Backup_Originais. Não recorte nem mova os arquivos: o jogo deve continuar com seus arquivos na pasta data.
+
+Nitroplus Blasterz/
+├── data/                     ← arquivos em uso pelo jogo
+└── Backup_Originais/         ← CÓPIAS dos arquivos originais
+    ├── a0bhcc0t0ba0chgo0gtttbh0fih6tzbgvsc
+    ├── axmetear0r0zf00dzf0erz0geyraafkrzf2
+    ├── u00gShcmpphbia0v0iwiiuixdtsTtimwap
+    └── nfumbyij0nyrn0gzrnXuyl0Duyuhumn0nxz
+
+Você pode guardar Backup_Originais em qualquer pasta de sua preferência (outro disco, Documentos etc.). ou deixá-la dentro da pasta do jogo, mantenha-a fora de data, para não confundir originais com arquivos instalados. Uma segunda cópia fora da instalação também é recomendável.
+
+- u00gShcmpphbia0v0iwiiuixdtsTtimwap — textos ingleses originais (EN).
+- nfumbyij0nyrn0gzrnXuyl0Duyuhumn0nxz — textos japoneses originais (JP).
+- axmetear0r0zf00dzf0erz0geyraafkrzf2 e a0bhcc0t0ba0chgo0gtttbh0fih6tzbgvsc — fontes originais.
+
+Atenção: o backup precisa conter os arquivos sem tradução, copiados antes da instalação de qualquer patch. Os nomes dos arquivos traduzidos são iguais, mas o conteúdo é diferente. O editor confere os hashes para impedir confusões. Não use a pasta data já traduzida como backup original.
+
+O programa funciona com três arquivos originais obrigatórios (EN e as duas fontes). O quarto, JP, é necessário para visualizar o japonês na comparação; por isso recomendamos guardar os quatro desde o começo. Sem JP, a tradução ainda pode ser editada, mas a coluna japonesa fica vazia.
+
+Backup em ZIP (alternativa)
+-----------------------------------
+
+Você também pode compactar os mesmos arquivos de Backup_Originais em um ZIP. Para selecionar referências originais, a pasta é mais simples; o ZIP também funciona. Não distribua os quatro arquivos do jogo junto com o editor.
+
+2. Abrir e continuar a tradução PT-BR 1.0 usando o ZIP
+-------------------------------------------------------
+
+1. Extraia o ZIP desta ferramenta em uma pasta separada e execute INICIAR_EDITOR.bat (Windows, com Python 3).
+2. Clique em Abrir tradução / projeto.
+3. Escolha o instalador da tradução, por exemplo Nitroplus_Blasterz_PTBR_1_0.zip.
+4. Na primeira abertura, informe onde estão seus originais: SIM para selecionar a pasta Backup_Originais ou NÃO para selecionar um ZIP de backup.
+5. O programa lê a tradução do ZIP e compara os textos com EN/JP originais. Ele não executa o instalador nem altera o jogo ao abrir.
+6. Edite os campos e use Salvar projeto (.ntproj) ou Salvar CSV antes de gerar/instalar alterações.
+
+Não é necessário ter o ZIP de uma versão anterior da tradução, nem qualquer pacote de migração. Basta o ZIP do instalador 1.0 e seu backup original.
+
+3. Abrir a tradução já instalada ou uma tradução própria
+-------------------------------------------------------
+
+- Arquivos instalados: clique em Abrir instalada (pasta/arquivos) e selecione a pasta data já traduzida ou os arquivos traduzidos individualmente. Quando solicitado, informe seu backup dos originais, não a pasta traduzida.
+- Tradução do próprio editor: clique em Abrir tradução / projeto e escolha um projeto .ntproj, CSV, TDF gerado pelo editor ou ZIP com o TDF traduzido. O mesmo backup original é usado para comparar e validar.
+- Começar do zero: clique em Abrir originais, selecione Backup_Originais e salve seu trabalho como projeto ou CSV.
+
+Após a primeira configuração, o programa pode reutilizar uma cópia privada verificada dos arquivos originais. A pasta Backup_Originais continua sendo sua cópia de segurança e não deve ser apagada.
+
+4. Revisar, salvar e instalar
+-------------------------------------------------------
+
+- S1/S2: caixa no estilo de visual novel, com prévia de até três linhas. O espaço é uma estimativa, não uma reprodução exata da fonte do jogo. Traduções antigas maiores não são truncadas ao abrir.
+- S3: textos de menu e interface, sem bloqueio de três linhas. Confira sempre a aparência dentro do jogo.
+- Copiar JP + EN + PT: copia os textos para ajudar na revisão manual.
+- Salvar projeto (.ntproj) preserva a tradução, as exclusões e as observações. Salvar CSV exporta a tabela editável. O editor cria cópias de segurança ao sobrescrever trabalhos anteriores.
+- Gerar TDF + fontes cria três arquivos em outra pasta, sem instalar no jogo.
+- Instalar tradução no jogo (com backup) solicita confirmação e guarda uma cópia da versão anterior, permitindo restaurá-la pelo próprio programa. Feche o jogo antes de instalar ou restaurar.
+
+O programa verifica a estrutura dos arquivos e avisa sobre caracteres sem suporte gráfico conhecido. O mapeamento de acentos e as fontes continuam sendo os já existentes no editor; não se deve presumir compatibilidade com todos os idiomas.
+
+5. Segurança e distribuição
+-------------------------------------------------------
+
+Não publique seu backup original, arquivos do jogo, conteúdo da pasta de backup privado do editor ou arquivos protegidos incluídos na sua instalação. Para compartilhar o tradutor manual, compartilhe somente este ZIP da ferramenta. A tradução PT-BR é distribuída separadamente pelo seu próprio instalador.
+
+O editor foi preparado para arquivos de uma versão específica do jogo, identificada por hashes. Outras versões podem ser rejeitadas. Sempre confira as traduções dentro do jogo antes de distribuir um patch.
+
+Crédito: GK. O código do editor é distribuído sob a licença MIT incluída em LICENCA_CODIGO_MIT.txt. Essa licença não abrange o jogo ou seus arquivos.

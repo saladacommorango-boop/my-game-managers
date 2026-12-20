@@ -1,0 +1,18 @@
+NITROPLUS BLASTERZ - GERENCIADOR V1.15
+Investigacao de sprites de combate (sem extracao geral)
+
+Preserva o tradutor, o instalador diferencial e os recursos de texturas da V1.14.
+Na aba Texturas e animacoes:
+1. Selecione a pasta de recursos do jogo.
+2. O filtro Candidatos a sprites destaca tres familias de arquivos, identificadas
+   no scan.csv do jogo. Sao hipoteses, nao sprites confirmados.
+3. Clique em Coletar amostras e salve NITRO_AMOSTRAS_SPRITES.zip fora do jogo.
+   O ZIP copia ate oito arquivos do catalogo, mantendo os nomes e um manifesto
+   com tamanho, cabecalho e SHA-256. Nao extrai imagens, nem altera o jogo.
+4. Envie somente esse ZIP para investigar o formato de sprites.
+
+A coleta usa os nomes do scan.csv enviado anteriormente. Se outra versao do
+jogo tiver nomes diferentes, alguns ou todos os arquivos podem estar ausentes.
+Nao e um decodificador novo: os sprites de combate continuam pendentes, assim
+como a reinsercao em resolucao HD. Os formatos conhecidos da V1.14 continuam
+funcionando. Nao execute o jogo com arquivos alterados sem backup.
