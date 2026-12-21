@@ -11,6 +11,7 @@ Projetos comunitários independentes para tradução e modificação de jogos de
 | **BlazBlue: Centralfiction** | V007 Beta | Textos, CSV, fontes PT-BR opcionais, exportação Drag and Drop e instalador | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/blazblue-v007) · [Documentação e código](BlazBlue-Centralfiction/) |
 | **Nitroplus Blasterz: Heroines Infinite Duel** | V1.18 Experimental | Textos, fontes, texturas compatíveis, atlas somente leitura, Drag and Drop e instalador diferencial | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/nitroplus-v1.18) · [Documentação e código](Nitroplus-Blasterz/) |
 | **Onechanbara Z2: Chaos** | V1.7 Experimental | Edição de textos, CSV, indicador de bytes e exportação de CAT; opção de exceder bytes com risco de corrupção | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) · [Avisos e documentação](onechanbara/) |
+| **Way of the Samurai 4** | V1.5.4 Experimental | Textos, CSV, ZIP de tradução, texturas compatíveis, exportação dos arquivos modificados e instalador com backup/restauração | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) |
 
 ## Requisitos dos gerenciadores
 
@@ -21,12 +22,13 @@ Instale o [Python para Windows](https://www.python.org/downloads/windows/) com T
 | **BlazBlue V007** | Python 3.10+ e Tkinter. Para gerar fontes PT-BR: [NumPy](https://pypi.org/project/numpy/) ≥ 1.24 e [Pillow](https://pypi.org/project/Pillow/) ≥ 10.0 | Execute `INSTALAR_DEPENDENCIAS_FONTES.bat` para fontes. [Script](BlazBlue-Centralfiction/codigos/INSTALAR_DEPENDENCIAS_FONTES.bat) · [requirements-fontes.txt](BlazBlue-Centralfiction/codigos/requirements-fontes.txt) |
 | **Nitroplus V1.18** | Python 3 e Tkinter; [Pillow](https://pypi.org/project/Pillow/) ≥ 10.3 para texturas | Execute `INSTALAR_DEPENDENCIAS.bat`. [Script](Nitroplus-Blasterz/codigos/INSTALAR_DEPENDENCIAS.bat) · [requirements-texturas.txt](Nitroplus-Blasterz/codigos/requirements-texturas.txt) |
 | **Onechanbara V1.7** | Python 3 com Tkinter; arquivos originais compatíveis do jogo | Execute `INICIAR_EDITOR.bat` após extrair o ZIP. Modo de excesso de bytes é experimental e desativado por padrão. |
+| **Way of the Samurai 4 V1.5.4** | Python 3 com Tkinter; instalação PC compatível e arquivos originais do jogo | Extraia o ZIP e siga `LEIA_PRIMEIRO.txt` para iniciar, importar traduções e exportar mods. |
 
 ### Como começar
 
 1. Baixe o gerenciador na Release correspondente e extraia o ZIP fora da pasta do jogo.
 2. Instale o Python e as dependências necessárias à ferramenta.
-3. Execute `ABRIR_GERENCIADOR.bat` (BlazBlue) ou `INICIAR_EDITOR.bat` (Nitroplus e Onechanbara).
+3. Execute `ABRIR_GERENCIADOR.bat` (BlazBlue) ou `INICIAR_EDITOR.bat` (Nitroplus e Onechanbara). Para WOTS4, siga o arquivo `LEIA_PRIMEIRO.txt` do pacote.
 4. Leia as instruções do projeto para importar os originais, editar e exportar com segurança.
 
 Os gerenciadores são experimentais. Consulte os formatos suportados e as limitações de cada projeto antes de exportar.
@@ -46,8 +48,10 @@ As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 d
 
 | Jogo | Conteúdo |
 | --- | --- |
-| Tokyo Necro | Gerenciador de textos da visual novel |
-| Demonbane | Gerenciador de textos da visual novel |
+| Tokyo Necro (PC) | Gerenciador da visual novel; sem pacote de tradução na página principal por enquanto |
+| Demonbane (PC) | Gerenciador da visual novel |
+| Demonbane (PS2) | Gerenciador de textos para adaptação da tradução |
+| Playboy: The Mansion (PS2) | Inseridor de arquivos e recurso `.vcl`, sujeitos a validação antes da publicação |
 
 A presença de um projeto nesta lista não significa que já exista uma versão pública disponível.
 
@@ -69,8 +73,10 @@ A presença de um projeto nesta lista não significa que já exista uma versão 
 
 Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations and PC game modding tools.
 
-**Available managers:** [BlazBlue Centralfiction V007 Beta](BlazBlue-Centralfiction/) (text editor and optional Brazilian Portuguese glyph generation), [Nitroplus Blasterz V1.18 Experimental](Nitroplus-Blasterz/) (text and supported texture editor), and [Onechanbara Z2: Chaos V1.7 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) (text/CSV editor and CAT export). The Onechanbara option to exceed original byte limits is unsafe and may corrupt game files. [Python](https://www.python.org/downloads/windows/) with Tkinter is required; see the requirements table above for NumPy/Pillow dependencies.
+**Available managers:** [Way of the Samurai 4 V1.5.4 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) (text/CSV/ZIP, modified-file export and installer), [BlazBlue Centralfiction V007 Beta](BlazBlue-Centralfiction/) (text editor and optional Brazilian Portuguese glyph generation), [Nitroplus Blasterz V1.18 Experimental](Nitroplus-Blasterz/) (text and supported texture editor), and [Onechanbara Z2: Chaos V1.7 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) (text/CSV editor and CAT export). The Onechanbara option to exceed original byte limits is unsafe and may corrupt game files. [Python](https://www.python.org/downloads/windows/) with Tkinter is required; see the requirements table above for NumPy/Pillow dependencies.
 
 **Standalone translations:** Onechanbara Z2: Chaos V1.0 and Dead or Alive 5 Last Round V5.2 Experimental. No manager, Python or modloader required.
+
+Planned: Tokyo Necro PC manager, Demonbane PC and PS2 managers, and Playboy: The Mansion PS2 inserter with `.vcl` resources. These are not yet published here.
 
 See [Releases](https://github.com/saladacommorango-boop/my-game-managers/releases) for downloads and compatibility notes. Always back up the original game files. These are unofficial community projects.
