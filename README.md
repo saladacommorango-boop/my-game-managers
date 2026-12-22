@@ -1,6 +1,6 @@
 # Gkariel Mods — Traduções PT-BR e Gerenciadores
 
-Projetos comunitários independentes para tradução e modificação de jogos de PC. Aqui você encontra **traduções prontas para instalar** e **gerenciadores para criar suas próprias modificações**.
+Projetos comunitários independentes para tradução e modificação de jogos de PC e PlayStation 2. Aqui você encontra **traduções prontas para instalar** e **gerenciadores para criar suas próprias modificações**.
 
 [Releases e downloads](https://github.com/saladacommorango-boop/my-game-managers/releases) · [Reportar um problema](https://github.com/saladacommorango-boop/my-game-managers/issues)
 
@@ -40,7 +40,10 @@ Não precisam de gerenciador, Python ou ModLoad.
 | Jogo | Versão | Instalação | Download |
 | --- | --- | --- | --- |
 | **Onechanbara Z2: Chaos** | V1.0 Experimental | Drag and Drop; somente textos, sem texturas | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-ptbr-v1.0) |
+| **Playboy: The Mansion (PS2)** | V1.0 (V126) Experimental | Reinseridor CSV de ISO; Windows 10/11, PowerShell 5.1; USA / NTSC-U, SLUS-20988; conteúdo adulto (+18) | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) |
 | **Dead or Alive 5 Last Round** | V5.2 Experimental | Drag and Drop; substituição de `message.lnk`; selecionar idioma espanhol | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) |
+
+Para Playboy, extraia o ZIP e arraste a ISO original sobre `INSTALAR_ARRASTE_A_ISO_AQUI.bat`. O pacote não inclui a ISO nem arquivos completos do jogo. Alguns balões de ações permanecem em inglês; a validação final no PS2 está pendente.
 
 As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 de DOA5 não foi novamente validada em jogo após a reorganização do pacote.
 
@@ -51,7 +54,6 @@ As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 d
 | Tokyo Necro (PC) | Gerenciador da visual novel; sem pacote de tradução na página principal por enquanto |
 | Demonbane (PC) | Gerenciador da visual novel |
 | Demonbane (PS2) | Gerenciador de textos para adaptação da tradução |
-| Playboy: The Mansion (PS2) | Inseridor de arquivos e recurso `.vcl`, sujeitos a validação antes da publicação |
 
 A presença de um projeto nesta lista não significa que já exista uma versão pública disponível.
 
@@ -71,12 +73,12 @@ A presença de um projeto nesta lista não significa que já exista uma versão 
 
 ## English
 
-Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations and PC game modding tools.
+Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations and PC and PlayStation 2 modding tools.
 
 **Available managers:** [Way of the Samurai 4 V1.5.4 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) (text/CSV/ZIP, modified-file export and installer), [BlazBlue Centralfiction V007 Beta](BlazBlue-Centralfiction/) (text editor and optional Brazilian Portuguese glyph generation), [Nitroplus Blasterz V1.18 Experimental](Nitroplus-Blasterz/) (text and supported texture editor), and [Onechanbara Z2: Chaos V1.7 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) (text/CSV editor and CAT export). The Onechanbara option to exceed original byte limits is unsafe and may corrupt game files. [Python](https://www.python.org/downloads/windows/) with Tkinter is required; see the requirements table above for NumPy/Pillow dependencies.
 
-**Standalone translations:** Onechanbara Z2: Chaos V1.0 and Dead or Alive 5 Last Round V5.2 Experimental. No manager, Python or modloader required.
+**Standalone translations:** Onechanbara Z2: Chaos V1.0 and Dead or Alive 5 Last Round V5.2 Experimental. [Playboy: The Mansion (PS2) v1.0 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) uses a standalone ISO patcher for the USA / NTSC-U release (SLUS-20988), Windows 10/11 and PowerShell 5.1. Adult content (18+). No manager, Python or modloader required.
 
-Planned: Tokyo Necro PC manager, Demonbane PC and PS2 managers, and Playboy: The Mansion PS2 inserter with `.vcl` resources. These are not yet published here.
+Planned: Tokyo Necro PC manager and Demonbane PC and PS2 managers. These are not yet published here.
 
 See [Releases](https://github.com/saladacommorango-boop/my-game-managers/releases) for downloads and compatibility notes. Always back up the original game files. These are unofficial community projects.
