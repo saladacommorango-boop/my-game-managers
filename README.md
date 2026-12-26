@@ -52,6 +52,8 @@ Não precisam de gerenciador, Python ou ModLoad.
 
 Para Playboy, extraia o ZIP e arraste a ISO original sobre `INSTALAR_ARRASTE_A_ISO_AQUI.bat`. O pacote não inclui a ISO nem arquivos completos do jogo. Alguns balões de ações permanecem em inglês; a validação final no PS2 está pendente.
 
+**Demonbane (PS2) — dossiê técnico:** não será desenvolvido um gerenciador gráfico oficial para PS2. Em seu lugar, o arquivo `DEMONBANE_PS2_DOSSIE_TECNICO_V001.zip` foi preparado para distribuição junto à [release da tradução](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0). Inclui documentação da ISO, formatos PCK/AFS/SFD, codificação, fontes, caixas de diálogo, escolhas, código de referência do instalador, ferramentas de laboratório, testes e um guia para continuar o projeto com auxílio de IA. É material técnico para quem deseja desenvolver suas próprias ferramentas, sem arquivos completos do jogo. Não é necessário para instalar a tradução.
+
 Para Mitsurugi Kamui Hikae, extraia o ZIP e arraste a pasta do jogo sobre `INSTALAR_ARRASTE_PASTA_AQUI.bat`. Requer uma instalação compatível da versão PC e Windows com PowerShell 5.1. A tradução foi feita com auxílio de IA e pode apresentar erros de interpretação ou formatação.
 
 As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 de DOA5 não foi novamente validada em jogo após a reorganização do pacote.
@@ -61,7 +63,6 @@ As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 d
 | Jogo | Conteúdo |
 | --- | --- |
 | Demonbane (PC) | Gerenciador da visual novel |
-| Demonbane (PS2) | Gerenciador de textos (separado da tradução já publicada) |
 
 A presença de um projeto nesta lista não significa que já exista uma versão pública disponível.
 
@@ -93,6 +94,6 @@ Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations a
 
 **Mitsurugi Kamui Hikae (PC):** [PT-BR v1.0 (V003) pre-release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) — AI-assisted translation of text, menus and the configuration tool. Standalone differential BAT installer with automatic backups; no Python required.
 
-Planned: Demonbane PC and PS2 managers. These are not yet published here.
+Planned: Demonbane PC manager. No official PS2 manager is planned; instead, the separate PS2 technical dossier (`DEMONBANE_PS2_DOSSIE_TECNICO_V001.zip`) is intended to accompany the [translation release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0). It includes format documentation, installer reference code, lab tools, tests and an AI-assisted development guide. It is not required to install the translation.
 
 See [Releases](https://github.com/saladacommorango-boop/my-game-managers/releases) for downloads and compatibility notes. Always back up the original game files. These are unofficial community projects.
