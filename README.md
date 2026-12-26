@@ -46,10 +46,13 @@ Não precisam de gerenciador, Python ou ModLoad.
 | **Dead or Alive 5 Last Round** | V5.2 Experimental | Drag and Drop; substituição de `message.lnk`; selecionar idioma espanhol | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) |
 | **Tokyo Necro (PC) — SFW** | V1.0 Beta 2 | Instalador da tradução PT-BR, incluindo textos não explícitos e recursos de interface; cenas com texto explícito permanecem no idioma original | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2) |
 | **Demonbane (PS2)** | V1.0 (V032) | Instalador direto na ISO japonesa DX Pack (SLPM-65490); diálogos, escolhas e cinco vídeos legendados | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0) · [Documentação](Demonbane-PS2/) |
+| **Mitsurugi Kamui Hikae (PC)** | V1.0 (V003) — Pré-release | Instalador diferencial por BAT, com backup automático; textos, menus, acentos e configurador em PT-BR; tradução com auxílio de IA | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) |
 
 **Tokyo Necro — aviso de compatibilidade:** desenvolvido com base nos arquivos da edição JAST 1.01; **ainda não foi validado numa instalação original adquirida diretamente da JAST**. A edição padrão da Steam não é suportada. O pacote SFW não inclui o jogo completo e não altera a classificação indicativa nem os demais conteúdos do jogo. Se você possui a versão original da JAST, informe os resultados dos testes pelas [Issues](https://github.com/saladacommorango-boop/my-game-managers/issues).
 
 Para Playboy, extraia o ZIP e arraste a ISO original sobre `INSTALAR_ARRASTE_A_ISO_AQUI.bat`. O pacote não inclui a ISO nem arquivos completos do jogo. Alguns balões de ações permanecem em inglês; a validação final no PS2 está pendente.
+
+Para Mitsurugi Kamui Hikae, extraia o ZIP e arraste a pasta do jogo sobre `INSTALAR_ARRASTE_PASTA_AQUI.bat`. Requer uma instalação compatível da versão PC e Windows com PowerShell 5.1. A tradução foi feita com auxílio de IA e pode apresentar erros de interpretação ou formatação.
 
 As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 de DOA5 não foi novamente validada em jogo após a reorganização do pacote.
 
@@ -87,6 +90,8 @@ Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations a
 **Tokyo Necro compatibility:** based on JAST edition v1.01 files; not yet confirmed on an officially purchased JAST installation. Standard Steam edition is unsupported. The SFW patch leaves sexually explicit text in its original language and does not remove adult game content.
 
 **Demonbane (PS2):** [PT-BR v1.0 Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0) · [Documentation](Demonbane-PS2/) — standalone ISO installer for the Japanese DX Pack (SLPM-65490), with translated dialogue, choices and five subtitled videos. Full campaign testing remains pending.
+
+**Mitsurugi Kamui Hikae (PC):** [PT-BR v1.0 (V003) pre-release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) — AI-assisted translation of text, menus and the configuration tool. Standalone differential BAT installer with automatic backups; no Python required.
 
 Planned: Demonbane PC and PS2 managers. These are not yet published here.
 
