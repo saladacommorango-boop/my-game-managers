@@ -2,7 +2,7 @@
 
 Tradução de fã para a visual novel de PlayStation 2, adaptada do projeto PT-BR de PC.
 
-**Build V032 — primeira versão pública prevista.**
+**Build V032 — primeira versão pública.**
 
 ## Compatibilidade
 
@@ -13,7 +13,7 @@ Tradução de fã para a visual novel de PlayStation 2, adaptada do projeto PT-B
 
 ## Download e instalação
 
-O pacote de distribuição previsto é `DEMONBANE_PS2_PTBR_V032_PUBLICACAO.zip` (aprox. 264 MB). Consulte as [Releases do repositório](https://github.com/saladacommorango-boop/my-game-managers/releases) para verificar sua disponibilidade.
+Baixe `DEMONBANE_PS2_PTBR_V032_PUBLICACAO.zip` (aprox. 264 MB) na [Release v1.0](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0).
 
 1. Baixe o ZIP da tradução e extraia todo o conteúdo, mantendo as pastas.
 2. Arraste a ISO original japonesa sobre `INSTALAR_ARRASTE_A_ISO_AQUI.bat`.
