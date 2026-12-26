@@ -45,6 +45,7 @@ Não precisam de gerenciador, Python ou ModLoad.
 | **Playboy: The Mansion (PS2)** | V1.0 (V126) Experimental | Reinseridor CSV de ISO; Windows 10/11, PowerShell 5.1; USA / NTSC-U, SLUS-20988 | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) |
 | **Dead or Alive 5 Last Round** | V5.2 Experimental | Drag and Drop; substituição de `message.lnk`; selecionar idioma espanhol | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) |
 | **Tokyo Necro (PC) — SFW** | V1.0 Beta 2 | Instalador da tradução PT-BR, incluindo textos não explícitos e recursos de interface; cenas com texto explícito permanecem no idioma original | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2) |
+| **Demonbane (PS2)** | V1.0 (V032) — publicação em preparação | Instalador direto na ISO japonesa DX Pack (SLPM-65490); diálogos, escolhas e cinco vídeos legendados | [Documentação](Demonbane-PS2/) · [Releases](https://github.com/saladacommorango-boop/my-game-managers/releases) |
 
 **Tokyo Necro — aviso de compatibilidade:** desenvolvido com base nos arquivos da edição JAST 1.01; **ainda não foi validado numa instalação original adquirida diretamente da JAST**. A edição padrão da Steam não é suportada. O pacote SFW não inclui o jogo completo e não altera a classificação indicativa nem os demais conteúdos do jogo. Se você possui a versão original da JAST, informe os resultados dos testes pelas [Issues](https://github.com/saladacommorango-boop/my-game-managers/issues).
 
@@ -57,7 +58,7 @@ As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 d
 | Jogo | Conteúdo |
 | --- | --- |
 | Demonbane (PC) | Gerenciador da visual novel |
-| Demonbane (PS2) | Gerenciador de textos para adaptação da tradução |
+| Demonbane (PS2) | Gerenciador de textos (separado do instalador PT-BR em preparação) |
 
 A presença de um projeto nesta lista não significa que já exista uma versão pública disponível.
 
@@ -84,6 +85,8 @@ Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations a
 **Standalone translations:** [Tokyo Necro PT-BR SFW V1.0 Beta 2](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2), Onechanbara Z2: Chaos V1.0 and Dead or Alive 5 Last Round V5.2 Experimental. [Playboy: The Mansion (PS2) v1.0 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) uses a standalone ISO patcher for the USA / NTSC-U release (SLUS-20988), Windows 10/11 and PowerShell 5.1. No manager, Python or modloader required.
 
 **Tokyo Necro compatibility:** based on JAST edition v1.01 files; not yet confirmed on an officially purchased JAST installation. Standard Steam edition is unsupported. The SFW patch leaves sexually explicit text in its original language and does not remove adult game content.
+
+**Demonbane (PS2):** [PT-BR v1.0 documentation](Demonbane-PS2/) — upcoming standalone ISO installer for the Japanese DX Pack (SLPM-65490), with translated dialogue, choices and five subtitled videos. Full campaign testing remains pending.
 
 Planned: Demonbane PC and PS2 managers. These are not yet published here.
 
