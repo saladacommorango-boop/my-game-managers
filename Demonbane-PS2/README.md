@@ -1,0 +1,41 @@
+# Kishin Houkou Demonbane (PS2) — Tradução PT-BR v1.0
+
+Tradução de fã para a visual novel de PlayStation 2, adaptada do projeto PT-BR de PC.
+
+**Build V032 — primeira versão pública prevista.**
+
+## Compatibilidade
+
+- Edição japonesa DX Pack — **SLPM-65490**.
+- Windows 10/11, com Windows PowerShell 5.1 integrado.
+- Espaço livre para uma segunda cópia da ISO.
+- É necessário possuir uma ISO original compatível. Outras edições não foram validadas.
+
+## Download e instalação
+
+O pacote de distribuição previsto é `DEMONBANE_PS2_PTBR_V032_PUBLICACAO.zip` (aprox. 264 MB). Consulte as [Releases do repositório](https://github.com/saladacommorango-boop/my-game-managers/releases) para verificar sua disponibilidade.
+
+1. Baixe o ZIP da tradução e extraia todo o conteúdo, mantendo as pastas.
+2. Arraste a ISO original japonesa sobre `INSTALAR_ARRASTE_A_ISO_AQUI.bat`.
+3. Aguarde a mensagem de sucesso.
+4. Abra a nova ISO, terminada em `_PTBR_V032.iso`, no PCSX2.
+
+A ISO original é preservada. O instalador verifica os arquivos de entrada e valida a cópia gerada. Não é preciso extrair a ISO, usar um gerenciador, baixar versões anteriores ou instalar Python para o BAT principal. Não execute o BAT de dentro do ZIP.
+
+## Conteúdo
+
+- Roteiro em português brasileiro, com adaptação da formatação das caixas de texto para PS2.
+- Fonte com acentos nos diálogos.
+- 61 opções de escolhas adaptadas para português, com rótulos compactos sem acentos.
+- Cinco vídeos legendados em PT-BR (141, 142, 196, 197 e 243), mantendo o áudio original do PS2.
+- Menus gráficos e os demais vídeos permanecem no idioma original.
+
+## Estado dos testes
+
+A tradução e a reprodução dos vídeos corrigidos foram testadas no PCSX2 durante o desenvolvimento. As duas primeiras escolhas foram confirmadas em jogo. A campanha completa, todas as escolhas e a execução em PS2 físico ainda não foram validadas de ponta a ponta. A alternativa Python foi testada com ISO simulada; o BAT principal de publicação ainda precisa de confirmação final no Windows com a ISO real.
+
+Caso encontre problemas, informe a cena, a edição/serial, a versão do emulador e o erro nas [Issues](https://github.com/saladacommorango-boop/my-game-managers/issues). Não envie a ISO ou recursos proprietários do jogo.
+
+## Créditos
+
+**GK / Gkariel Mods** — projeto comunitário independente, sem vínculo oficial com os titulares do jogo. Nenhuma ISO completa é incluída.
