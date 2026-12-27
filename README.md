@@ -1,125 +1,80 @@
-# Demonbane PC — Tradução PT-BR e Translation Manager
+# GK / Gkariel Mods — Traduções PT-BR e ferramentas de modding
 
-Projeto de fã para a edição inglesa de **Deus Machina Demonbane para PC (2011)**, desenvolvido por GK / Gkariel Mods com auxílio de inteligência artificial, revisão manual e testes técnicos.
+Bem-vindo! Este é o índice dos meus projetos de tradução de jogos para português brasileiro, gerenciadores de textos, ModLoads, ferramentas de texturas e melhorias gráficas.
 
-## Downloads
+Dediquei aproximadamente **dois meses** à criação, adaptação e publicação destes projetos. Compartilho o que consegui desenvolver para que outras pessoas possam continuar, aprimorar ou reaproveitar o trabalho.
 
-Na seção **Releases** do repositório, procure:
+- [Projetos gerais e releases](https://github.com/saladacommorango-boop/my-game-managers/releases)
+- [Repositório SENRAN KAGURA — Mods and Translations](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations)
+- [Todas as releases de SENRAN KAGURA](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases)
 
-| Release | Tag | Conteúdo |
+## Aviso importante sobre traduções com IA
+
+Grande parte das traduções foi produzida com auxílio de inteligência artificial, combinada com revisão manual e verificações técnicas. **As traduções não são 100% perfeitas nem substituem uma revisão linguística humana completa.** Podem existir erros de contexto, interpretação, gênero, terminologia, trechos não traduzidos ou problemas de formatação. Algumas ferramentas e patches também permanecem em beta ou em estado experimental.
+
+## Sinta-se livre para continuar o trabalho
+
+Qualquer pessoa pode pegar minhas traduções e os gerenciadores publicados, corrigir erros, revisar as falas, adaptar o conteúdo, melhorar as ferramentas ou **começar uma tradução completamente do zero**, se preferir. Não é necessário usar a minha tradução como base. A ideia é que essas ferramentas sirvam à comunidade, inclusive se outras pessoas quiserem manter versões próprias ou publicar suas melhorias.
+
+Aproveite o código-fonte quando estiver disponível, compartilhe correções e faça forks à vontade, respeitando as licenças aplicáveis e os direitos sobre materiais dos jogos e componentes de terceiros. Não é obrigatório enviar suas mudanças de volta ao meu repositório.
+
+## Traduções e gerenciadores — projetos gerais
+
+Os links abaixo levam às releases públicas, com os arquivos, os requisitos e as instruções de instalação.
+
+| Jogo | Tradução PT-BR | Gerenciador / ferramentas |
 | --- | --- | --- |
-| Demonbane PC — Tradução PT-BR v1.0 (SFW) | `demonbane-pc-ptbr-v1.0` | Tradução pública V515, menus/HUD e vídeos |
-| Demonbane PC — Translation Manager 1.0 RC8 | `demonbane-manager-v1.0-rc8` | Gerenciador e código-fonte |
+| **Demonbane PC** | [V1.0 SFW — V515 Hotfix 1](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-pc-ptbr-v1.0) | [Translation Manager 1.0 RC8 + fonte](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-manager-v1.0-rc8) · [Documentação](Demonbane-PC/README.md) |
+| **Kishin Houkou Demonbane (PS2)** | [V1.0 — V032](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0) | Dossiê técnico na mesma release · [Documentação](Demonbane-PS2) |
+| **Tokyo Necro** | [V1.0 Beta 2 (SFW)](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2) | [Translation Manager Beta 2 + fonte](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-manager-v1.0-beta2) |
+| **Mitsurugi Kamui Hikae** | [V1.0 — V003](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) | Instalador na release |
+| **Onechanbara Z2: Chaos** | [V1.0](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-ptbr-v1.0) | [Gerenciador V1.7 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) · [Projeto](onechanbara) |
+| **Way of the Samurai 4** | — | [Gerenciador V1.5.4](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) |
+| **BlazBlue Centralfiction** | — | [Text Manager V007 Beta](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/blazblue-v007) · [Projeto](BlazBlue-Centralfiction) |
+| **Nitroplus Blasterz** | — | [Game Manager V1.18 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/nitroplus-v1.18) · [Projeto](Nitroplus-Blasterz) |
+| **Dead or Alive 5 Last Round** | [V5.2 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) | — |
+| **Playboy: The Mansion (PS2)** | [V1.0 — V126](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) | — |
 
-## Tradução PT-BR
+### Demonbane PC — instalação
 
-- Diálogos e narrativa classificados como SFW.
-- 158 texturas de menus e HUD traduzidas.
-- 50 escolhas SFW e rótulos de interface.
-- Três cenas animadas legendadas para PC.
-- Revisão técnica de quebras de linha, sobreposições e comandos de texto.
-- CSV e aplicador compatível com a edição indicada.
+A release SFW atual inclui o instalador unificado **V515 Hotfix 1**: textos, 158 texturas de menus/HUD e três cenas animadas legendadas. Extraia o ZIP e execute `INSTALAR_TUDO.bat`. O gerenciador RC8 é disponibilizado separadamente com seu código-fonte. Requer a edição inglesa de PC compatível e Python 3.9+ com Tkinter. Para todos os detalhes e ressalvas de teste, consulte a [documentação de Demonbane PC](Demonbane-PC/README.md).
 
-### Instalação
+**Versões NSFW:** existem versões integrais de Demonbane PC e Tokyo Necro, mas elas não estão disponíveis neste GitHub. Ainda não encontrei um local adequado para publicá-las. As edições SFW não devem ser confundidas com uma versão que remove conteúdo adulto do jogo original.
 
-1. Tenha uma cópia compatível da edição inglesa de PC e instale **Python 3.9 ou superior, com Tkinter**.
-2. Feche o jogo, extraia o ZIP da tradução fora da pasta do jogo e leia `LEIA_ME.txt`.
-3. Abra `APLICAR_TEXTOS_PTBR.bat`, selecione a pasta do jogo e siga as instruções para gerar os arquivos. Faça backup dos originais antes de substituir qualquer arquivo.
-4. Para os menus, extraia o ZIP `APLICADOR_MENU_PTBR.zip` e siga as instruções dele.
-5. Para as cenas animadas, execute `APLICAR_VIDEOS_PTBR.bat`. O aplicador conserva os vídeos originais em uma pasta de backup e possui uma opção de restauração.
+## SENRAN KAGURA — traduções, ModLoads e melhorias gráficas
 
-A reprodução dos vídeos no motor do jogo e a compatibilidade de todas as telas ainda precisam de confirmação em jogo.
+Os projetos desta franquia estão reunidos em um [repositório separado](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations). Consulte os requisitos específicos de cada jogo antes de instalar.
 
-### Aviso sobre a versão NSFW
+| Jogo | Tradução PT-BR | ModLoad | Gerenciador de textos | Graphics |
+| --- | --- | --- | --- | --- |
+| **Estival Versus** | — | [V1](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/v1.0) | [V1.0 Beta](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/estival-text-manager-v1.0-beta) | [V045 RC1](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/estival-graphics) |
+| **Burst Re:Newal** | — | [V1](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/burst-v1) | [V1.0](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/burst-text-manager-v1.0) | — |
+| **Shinovi Versus** | [V1.2](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/shinovi-ptbr-v1.2) | [V1.3 Beta](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/shinovi-v1.3-beta) | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/shinovi-text-manager-v1.0) | — |
+| **Peach Ball** | — | [V1.0](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/peach-ball-v1.0) | [V1.0 Beta](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/peach-ball-text-manager-v1.0-beta) | [V028](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/graphics-peach-ball-v028) |
+| **Reflexions** | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/reflexions-ptbr-v1.0-experimental) | [V007 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/reflexions-v007-experimentall) | [V1.0 Beta](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/reflexions-text-manager-v1.0-beta) | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/reflexions-graphics-v1.0-experimental) |
+| **Bon Appétit!** | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/bon-appetit-ptbr-v1.0-experimental) | [V007 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/bon-appetit-v007-experimental) | [V1.0 Beta](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/bon-appetit-text-manager-v1.0-beta) | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/bon-appetit-graphics-v1.0-experimental) |
+| **Neptunia x SENRAN KAGURA Ninja Wars** | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/ninja-wars-ptbr-v1.0-experimental) | [V005 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/ninja-wars-v005-experimental) | [V1.0 experimental](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/ninja-wars-text-manager-v1.0-experimental) | — |
+| **SENRAN KAGURA 2: Deep Crimson (3DS)** | [V022 — Azahar, sem HD](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/deep-crimson-ptbr-v022-azahar) | Não se aplica | — | — |
 
-A versão integral da tradução, incluindo os textos adultos, **existe**, mas não está disponível no GitHub porque o autor ainda não encontrou um local adequado para publicá-la.
+**Ferramenta geral:** [SENRAN KAGURA Texture Manager V1.13 Beta](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases/tag/texture-manager-v1.13-beta) — extração, substituição e adaptação de texturas entre jogos.
 
-A edição SFW não inclui traduções classificadas como +18 ou de classificação incerta; ela **não censura nem remove o conteúdo adulto da cópia original do jogo**.
+O traço (—) indica que não há uma release pública separada dessa categoria nos repositórios listados. Não significa necessariamente que o trabalho nunca foi desenvolvido.
 
-## Translation Manager 1.0 RC8
+As releases experimentais de Reflexions, Bon Appétit! e Ninja Wars foram desenvolvidas para versões iniciais de PC; a compatibilidade com builds atuais da Steam não foi confirmada. Deep Crimson é para o emulador Azahar, não para PC nativo.
 
-Editor offline para criar e revisar traduções, sem necessidade de conexão à internet, inteligência artificial ou bibliotecas instaladas via pip.
+## Instalação e requisitos
 
-### Funcionalidades
+- Baixe o pacote correspondente ao jogo e à versão compatível, pela página da release.
+- Siga o README e as instruções incluídas em cada pacote. Alguns gerenciadores exigem Python com Tkinter ou outras dependências; outros instaladores são independentes.
+- Faça backup dos arquivos do jogo e dos saves. Não ignore erros de compatibilidade nem misture versões diferentes.
+- As releases marcadas como pré-lançamento, beta ou experimental podem exigir testes adicionais. Consulte as limitações documentadas em cada release.
 
-- Leitura de `nss.npa` original ou modificado compatível.
-- Importação e exportação de CSV UTF-8; projetos locais em JSON.
-- Filtros de tradução e pendências técnicas, busca global, substituição com prévia e edição individual.
-- Identificação dos tipos de caixas NSS quando há correspondência com o mapa estrutural.
-- Preservação de quebras de linha e marcadores de segmentos durante a geração.
-- Validação de IDs, hashes, comandos e codificação.
-- Criação de novo NPA a partir de base original ou modificada.
-- Criação de instalador ZIP, com opção de geração do executável compatível com acentos PT-BR.
-- Importação de um mesmo CSV com hashes originais em bases modificadas estruturalmente compatíveis (RC8).
+## Problemas, sugestões e contribuições
 
-### Executar
+Se encontrar erros, abra uma [Issue neste repositório](https://github.com/saladacommorango-boop/my-game-managers/issues) ou no [repositório de SENRAN KAGURA](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/issues) correspondente. Informe o jogo, a versão da ferramenta ou tradução e o que aconteceu. Correções, melhorias e novas traduções da comunidade são bem-vindas.
 
-No Windows, instale [Python](https://www.python.org/) 3.9+ com Tkinter. Extraia todos os arquivos do gerenciador na mesma pasta e execute:
+## Créditos e licença
 
-- `START_MANAGER.bat`, ou
-- `python demonbane_manager.py`
+**GK / Gkariel Mods** — desenvolvimento, coordenação, localização e testes, com auxílio de inteligência artificial.
 
-Não é necessário compilar o programa.
-
-Abra o `nss.npa`, importe o CSV, selecione a coluna de tradução e confira os registros e as pendências. Na criação de NPA ou instalador, escolha se deseja incluir a adaptação do executável. A seleção de EXE é opcional; sem essa adaptação, seu jogo precisa já estar preparado para exibir acentos PT-BR.
-
-### CSV
-
-Formato mínimo:
-
-```csv
-id;hash_en;pt
-```
-
-Use os identificadores e hashes exportados pelo gerenciador; não invente nem renumere IDs. `text_id` é opcional. São aceitos ponto e vírgula, vírgula ou tabulação e campos multilinha entre aspas. Use UTF-8. Preserve os marcadores `<<TRECHO_002>>` e seguintes, os comandos `<k>`, tags de voz e outros comandos do motor. O RC8 não faz refluxo automático na reinserção.
-
-O modo de geração com pendências requer confirmação e não ignora verificações obrigatórias de identidade, segmentos e codificação. Verifique as pendências antes de publicar uma tradução. O mapa de caixas é informativo; caixas desconhecidas exigem conferência em jogo.
-
-### Compatibilidade
-
-Somente a edição inglesa de PC (2011), com bases originais ou modificadas estruturalmente compatíveis. Não é compatível com as versões japonesas ou com a edição PS2.
-
-Hashes SHA-256 da base suportada:
-
-- `nss.npa` original: `cc3363b96a7f23951bab2f097ec36c2e724a75d47e6bd5b20b7c5ea8bb64978d`
-- `db_usa.exe` original: `262d3cba2c08e2339ccd7f12967a173b427b82b4dd7bf8dce0dd453a5d4d8ae6`
-- `db_usa.exe` após patch V3.1: `b534be7a41e5d45a79132bf02291b823609a19c7ff843401899fda95dd4a190c`
-
-Não force a instalação se a verificação falhar. Faça backup dos arquivos e dos projetos.
-
-### Código-fonte e arquivos de suporte
-
-O fonte Python é distribuído junto do gerenciador:
-
-| Arquivo | Finalidade |
-| --- | --- |
-| `demonbane_manager.py` | Interface Tkinter |
-| `manager_core.py` | Projetos, CSV, busca e geração |
-| `demonbane_npa.py` | Leitura e reinserção no NPA |
-| `demonbane_patchlib.py` | Validação e aplicação de patches |
-| `demonbane_instalador.py`, `modified_installer.py` | Instaladores |
-| `engine_v19_core.py`, `engine_v31_patch.py` | Adaptação de fonte e executável |
-| `hook_ansi_unicode_x86.bin` | Pequeno hook binário auxiliar da adaptação de acentos |
-| `portable_index.json.gz` | Índice de IDs, hashes e metadados estruturais, sem falas |
-| `MAPA_CAIXAS_POR_ID.csv` | Metadados de caixas |
-| `CSV_TEMPLATE.csv` | Modelo vazio de CSV |
-| `test_manager.py`, `test_rc7.py`, `test_rc8.py` | Testes automatizados |
-
-**Não remova** os arquivos auxiliares de compatibilidade. O hook binário é mantido do RC8; seu fonte Assembly separado não está incluído.
-
-Para executar os testes a partir da pasta do gerenciador:
-
-```sh
-python -m unittest discover -p "test_*.py"
-```
-
-Os testes sintéticos não requerem o jogo. Os casos que verificam o EXE real são pulados quando as cópias locais de teste não estão disponíveis. A compatibilidade do RC8 foi verificada offline com 38.332 registros em bases fornecidas pelo usuário. O gerenciador continua sendo um release candidate; testes locais no Windows e no jogo são recomendados.
-
-## Problemas e sugestões
-
-Abra uma Issue informando a versão, o erro apresentado e se o seu NPA é original ou modificado. Não publique cópias de arquivos do jogo, roteiros extraídos, conteúdo privado ou traduções adultas nas Issues.
-
-## Créditos
-
-GK / Gkariel Mods — projeto de fã não oficial, desenvolvido com auxílio de IA.
-Demonbane e seus respectivos materiais pertencem aos titulares dos direitos. O gerenciador não inclui o jogo, os executáveis originais, NPA integral, falas extraídas nem a tradução.
+Projetos de fã, não oficiais e sem vínculo com os desenvolvedores ou distribuidores dos jogos originais. Os jogos, marcas, recursos originais e componentes de terceiros pertencem aos respectivos titulares. Consulte a [licença do repositório](LICENSE) e as licenças dos componentes distribuídos.
