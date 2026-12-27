@@ -6,7 +6,7 @@ Tradução de fã para a visual novel de PlayStation 2, adaptada do projeto PT-B
 
 ## Compatibilidade
 
-- Edição japonesa DX Pack — **SLPM-65490**.
+- ISO original utilizada no desenvolvimento e nos testes: **Kishin Houkou Demonbane (Japan) (DX Pack)** — edição japonesa, serial **SLPM-65490**.
 - Windows 10/11, com Windows PowerShell 5.1 integrado.
 - Espaço livre para uma segunda cópia da ISO.
 - É necessário possuir uma ISO original compatível. Outras edições não foram validadas.
