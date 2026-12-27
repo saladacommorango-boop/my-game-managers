@@ -8,6 +8,10 @@ Dediquei aproximadamente **dois meses** à criação, adaptação e publicação
 - [Repositório SENRAN KAGURA — Mods and Translations](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations)
 - [Todas as releases de SENRAN KAGURA](https://github.com/saladacommorango-boop/Senran-Kagura-Mods-and-Translations/releases)
 
+## Aviso sobre futuras atualizações
+
+**A partir de 27/12/2026, as chances de novas atualizações oficiais por minha parte são mínimas.** Não há previsão nem garantia de novos patches, correções ou versões. Os projetos publicados permanecerão disponíveis para que a comunidade possa utilizá-los, revisá-los, corrigi-los e continuar o trabalho por conta própria.
+
 ## Aviso importante sobre traduções com IA
 
 Grande parte das traduções foi produzida com auxílio de inteligência artificial, combinada com revisão manual e verificações técnicas. **As traduções não são 100% perfeitas nem substituem uma revisão linguística humana completa.** Podem existir erros de contexto, interpretação, gênero, terminologia, trechos não traduzidos ou problemas de formatação. Algumas ferramentas e patches também permanecem em beta ou em estado experimental.
