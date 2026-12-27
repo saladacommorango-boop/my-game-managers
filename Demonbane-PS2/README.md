@@ -30,6 +30,8 @@ A ISO original é preservada. O instalador verifica os arquivos de entrada e val
 - Cinco vídeos legendados em PT-BR (141, 142, 196, 197 e 243), mantendo o áudio original do PS2.
 - Menus gráficos e os demais vídeos permanecem no idioma original.
 
+**Aviso sobre as legendas:** uma cena animada exclusiva do PS2, com falas em japonês, permanece sem legendas em português. Não foi encontrada uma tradução ou transcrição confiável, e as tentativas de isolamento de voz e reconhecimento automático de fala não conseguiram identificar os diálogos. A cena foi preservada no idioma original para evitar uma tradução incorreta. Essa cena não existe na versão de PC.
+
 ## Estado dos testes
 
 A tradução e a reprodução dos vídeos corrigidos foram testadas no PCSX2 durante o desenvolvimento. As duas primeiras escolhas foram confirmadas em jogo. A campanha completa e todas as escolhas ainda não foram validadas de ponta a ponta.
