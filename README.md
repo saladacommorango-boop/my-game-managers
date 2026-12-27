@@ -33,9 +33,9 @@ Os links abaixo levam às releases públicas, com os arquivos, os requisitos e a
 | **Tokyo Necro** | [V1.0 Beta 2 (SFW)](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2) | [Translation Manager Beta 2 + fonte](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-manager-v1.0-beta2) |
 | **Mitsurugi Kamui Hikae** | [V1.0 — V003](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) | Instalador na release |
 | **Onechanbara Z2: Chaos** | [V1.0](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-ptbr-v1.0) | [Gerenciador V1.7 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) · [Projeto](onechanbara) |
-| **Way of the Samurai 4** | — | [Gerenciador V1.5.4](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) |
-| **BlazBlue Centralfiction** | — | [Text Manager V007 Beta](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/blazblue-v007) · [Projeto](BlazBlue-Centralfiction) |
-| **Nitroplus Blasterz** | — | [Game Manager V1.18 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/nitroplus-v1.18) · [Projeto](Nitroplus-Blasterz) |
+| **Way of the Samurai 4** | [Tradução PT-BR (Nexus Mods)](https://www.nexusmods.com/wayofthesamurai4/mods/13) | [Gerenciador V1.5.4](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) |
+| **BlazBlue Centralfiction** | [Tradução PT-BR (Nexus Mods)](https://www.nexusmods.com/blazbluecentralfiction/mods/20) | [Text Manager V007 Beta](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/blazblue-v007) · [Projeto](BlazBlue-Centralfiction) |
+| **Nitroplus Blasterz** | [Tradução PT-BR 1.0 (Mod DB)](https://www.moddb.com/mods/traduo-nitroplus-blasterz-heroines-infinite-duel/downloads/nitroplus-blasterz-ptbr-1-0) | [Game Manager V1.18 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/nitroplus-v1.18) · [Projeto](Nitroplus-Blasterz) |
 | **Dead or Alive 5 Last Round** | [V5.2 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) | — |
 | **Playboy: The Mansion (PS2)** | [V1.0 — V126](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) | — |
 
