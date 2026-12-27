@@ -32,7 +32,9 @@ A ISO original é preservada. O instalador verifica os arquivos de entrada e val
 
 ## Estado dos testes
 
-A tradução e a reprodução dos vídeos corrigidos foram testadas no PCSX2 durante o desenvolvimento. As duas primeiras escolhas foram confirmadas em jogo. A campanha completa, todas as escolhas e a execução em PS2 físico ainda não foram validadas de ponta a ponta. A alternativa Python foi testada com ISO simulada; o BAT principal de publicação ainda precisa de confirmação final no Windows com a ISO real.
+A tradução e a reprodução dos vídeos corrigidos foram testadas no PCSX2 durante o desenvolvimento. As duas primeiras escolhas foram confirmadas em jogo. A campanha completa e todas as escolhas ainda não foram validadas de ponta a ponta.
+
+**Atualização de 27/12/2026 — PS2 físico:** a ISO traduzida V032 iniciou com sucesso em um PlayStation 2 real, chegando à tela inicial de START. Não foi possível prosseguir devido a um problema no controle. Somente a inicialização foi confirmada; a jogabilidade, os diálogos, as escolhas e a reprodução dos vídeos no console físico ainda precisam ser testados. A alternativa Python foi testada com ISO simulada; o BAT principal de publicação ainda precisa de confirmação final no Windows com a ISO real.
 
 Caso encontre problemas, informe a cena, a edição/serial, a versão do emulador e o erro nas [Issues](https://github.com/saladacommorango-boop/my-game-managers/issues). Não envie a ISO ou recursos proprietários do jogo.
 
