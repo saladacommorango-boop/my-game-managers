@@ -43,6 +43,8 @@ Os links abaixo levam às releases públicas, com os arquivos, os requisitos e a
 
 **Atualização de 27/12/2026:** a ISO traduzida V032 iniciou com sucesso em um PlayStation 2 real, chegando à tela inicial de START. O teste não avançou além dessa tela devido a um problema no controle. A jogabilidade, os diálogos, as escolhas e os vídeos no console físico ainda não foram validados. Consulte a [documentação de Demonbane PS2](Demonbane-PS2/README.md).
 
+**Aviso sobre as legendas:** uma cena animada exclusiva do PS2, com falas em japonês, permanece sem legendas em português. Não foi encontrada uma tradução ou transcrição confiável, e as tentativas de isolamento de voz e reconhecimento automático de fala não conseguiram identificar os diálogos. A cena foi preservada no idioma original para evitar uma tradução incorreta. Essa cena não existe na versão de PC.
+
 ### Demonbane PC — instalação
 
 A release SFW atual inclui o instalador unificado **V515 Hotfix 1**: textos, 158 texturas de menus/HUD e três cenas animadas legendadas. Extraia o ZIP e execute `INSTALAR_TUDO.bat`. O gerenciador RC8 é disponibilizado separadamente com seu código-fonte. Requer a edição inglesa de PC compatível e Python 3.9+ com Tkinter. Para todos os detalhes e ressalvas de teste, consulte a [documentação de Demonbane PC](Demonbane-PC/README.md).
