@@ -1,99 +1,125 @@
-# Gkariel Mods — Traduções PT-BR e Gerenciadores
+# Demonbane PC — Tradução PT-BR e Translation Manager
 
-Projetos comunitários independentes para tradução e modificação de jogos de PC e PlayStation 2. Aqui você encontra **traduções prontas para instalar** e **gerenciadores para criar suas próprias modificações**.
+Projeto de fã para a edição inglesa de **Deus Machina Demonbane para PC (2011)**, desenvolvido por GK / Gkariel Mods com auxílio de inteligência artificial, revisão manual e testes técnicos.
 
-[Releases e downloads](https://github.com/saladacommorango-boop/my-game-managers/releases) · [Reportar um problema](https://github.com/saladacommorango-boop/my-game-managers/issues)
+## Downloads
 
-## Gerenciadores disponíveis
+Na seção **Releases** do repositório, procure:
 
-| Jogo | Versão | Funcionalidades | Download e documentação |
-| --- | --- | --- | --- |
-| **BlazBlue: Centralfiction** | V007 Beta | Textos, CSV, fontes PT-BR opcionais, exportação Drag and Drop e instalador | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/blazblue-v007) · [Documentação e código](BlazBlue-Centralfiction/) |
-| **Nitroplus Blasterz: Heroines Infinite Duel** | V1.18 Experimental | Textos, fontes, texturas compatíveis, atlas somente leitura, Drag and Drop e instalador diferencial | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/nitroplus-v1.18) · [Documentação e código](Nitroplus-Blasterz/) |
-| **Onechanbara Z2: Chaos** | V1.7 Experimental | Edição de textos, CSV, indicador de bytes e exportação de CAT; opção de exceder bytes com risco de corrupção | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) · [Avisos e documentação](onechanbara/) |
-| **Way of the Samurai 4** | V1.5.4 Experimental | Textos, CSV, ZIP de tradução, texturas compatíveis, exportação dos arquivos modificados e instalador com backup/restauração | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) |
-| **Tokyo Necro (PC)** | V1.0 Beta 2 | Editor de textos, importação/exportação CSV e ferramentas para gerar mods e instaladores | [Gerenciador e código-fonte](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-manager-v1.0-beta2) |
-
-## Requisitos dos gerenciadores
-
-Para os gerenciadores baseados em Python, instale o [Python para Windows](https://www.python.org/downloads/windows/) com Tcl/Tk (Tkinter). Confira os requisitos específicos de cada ferramenta; os pacotes prontos de tradução não exigem Python.
-
-| Gerenciador | Requisitos | Instalação das dependências |
+| Release | Tag | Conteúdo |
 | --- | --- | --- |
-| **BlazBlue V007** | Python 3.10+ e Tkinter. Para gerar fontes PT-BR: [NumPy](https://pypi.org/project/numpy/) ≥ 1.24 e [Pillow](https://pypi.org/project/Pillow/) ≥ 10.0 | Execute `INSTALAR_DEPENDENCIAS_FONTES.bat` para fontes. [Script](BlazBlue-Centralfiction/codigos/INSTALAR_DEPENDENCIAS_FONTES.bat) · [requirements-fontes.txt](BlazBlue-Centralfiction/codigos/requirements-fontes.txt) |
-| **Nitroplus V1.18** | Python 3 e Tkinter; [Pillow](https://pypi.org/project/Pillow/) ≥ 10.3 para texturas | Execute `INSTALAR_DEPENDENCIAS.bat`. [Script](Nitroplus-Blasterz/codigos/INSTALAR_DEPENDENCIAS.bat) · [requirements-texturas.txt](Nitroplus-Blasterz/codigos/requirements-texturas.txt) |
-| **Onechanbara V1.7** | Python 3 com Tkinter; arquivos originais compatíveis do jogo | Execute `INICIAR_EDITOR.bat` após extrair o ZIP. Modo de excesso de bytes é experimental e desativado por padrão. |
-| **Way of the Samurai 4 V1.5.4** | Python 3 com Tkinter; instalação PC compatível e arquivos originais do jogo | Extraia o ZIP e siga `LEIA_PRIMEIRO.txt` para iniciar, importar traduções e exportar mods. |
-| **Tokyo Necro V1.0 Beta 2** | Arquivos compatíveis da edição JAST; requisitos específicos descritos no ZIP do gerenciador | Extraia o ZIP, leia as instruções incluídas e use uma cópia de segurança dos arquivos originais. A compatibilidade com a versão JAST adquirida oficialmente ainda não foi confirmada. |
+| Demonbane PC — Tradução PT-BR v1.0 (SFW) | `demonbane-pc-ptbr-v1.0` | Tradução pública V515, menus/HUD e vídeos |
+| Demonbane PC — Translation Manager 1.0 RC8 | `demonbane-manager-v1.0-rc8` | Gerenciador e código-fonte |
 
-### Como começar
+## Tradução PT-BR
 
-1. Baixe o gerenciador na Release correspondente e extraia o ZIP fora da pasta do jogo.
-2. Instale Python e outras dependências **somente se** forem exigidas pelo gerenciador escolhido.
-3. Execute `ABRIR_GERENCIADOR.bat` (BlazBlue) ou `INICIAR_EDITOR.bat` (Nitroplus e Onechanbara). Para WOTS4 e Tokyo Necro, siga as instruções do pacote correspondente.
-4. Leia as instruções do projeto para importar os originais, editar e exportar com segurança.
+- Diálogos e narrativa classificados como SFW.
+- 158 texturas de menus e HUD traduzidas.
+- 50 escolhas SFW e rótulos de interface.
+- Três cenas animadas legendadas para PC.
+- Revisão técnica de quebras de linha, sobreposições e comandos de texto.
+- CSV e aplicador compatível com a edição indicada.
 
-Os gerenciadores são experimentais. Consulte os formatos suportados e as limitações de cada projeto antes de exportar.
+### Instalação
 
-## Traduções PT-BR independentes
+1. Tenha uma cópia compatível da edição inglesa de PC e instale **Python 3.9 ou superior, com Tkinter**.
+2. Feche o jogo, extraia o ZIP da tradução fora da pasta do jogo e leia `LEIA_ME.txt`.
+3. Abra `APLICAR_TEXTOS_PTBR.bat`, selecione a pasta do jogo e siga as instruções para gerar os arquivos. Faça backup dos originais antes de substituir qualquer arquivo.
+4. Para os menus, extraia o ZIP `APLICADOR_MENU_PTBR.zip` e siga as instruções dele.
+5. Para as cenas animadas, execute `APLICAR_VIDEOS_PTBR.bat`. O aplicador conserva os vídeos originais em uma pasta de backup e possui uma opção de restauração.
 
-Não precisam de gerenciador, Python ou ModLoad.
+A reprodução dos vídeos no motor do jogo e a compatibilidade de todas as telas ainda precisam de confirmação em jogo.
 
-| Jogo | Versão | Instalação | Download |
-| --- | --- | --- | --- |
-| **Onechanbara Z2: Chaos** | V1.0 Experimental | Drag and Drop; somente textos, sem texturas | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-ptbr-v1.0) |
-| **Playboy: The Mansion (PS2)** | V1.0 (V126) Experimental | Reinseridor CSV de ISO; Windows 10/11, PowerShell 5.1; USA / NTSC-U, SLUS-20988 | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) |
-| **Dead or Alive 5 Last Round** | V5.2 Experimental | Drag and Drop; substituição de `message.lnk`; selecionar idioma espanhol | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) |
-| **Tokyo Necro (PC) — SFW** | V1.0 Beta 2 | Instalador da tradução PT-BR, incluindo textos não explícitos e recursos de interface; cenas com texto explícito permanecem no idioma original | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2) |
-| **Demonbane (PS2)** | V1.0 (V032) | Instalador direto na ISO japonesa DX Pack (SLPM-65490); diálogos, escolhas e cinco vídeos legendados | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0) · [Documentação](Demonbane-PS2/) |
-| **Mitsurugi Kamui Hikae (PC)** | V1.0 (V003) — Pré-release | Instalador diferencial por BAT, com backup automático; textos, menus, acentos e configurador em PT-BR; tradução com auxílio de IA | [Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) |
+### Aviso sobre a versão NSFW
 
-**Tokyo Necro — aviso de compatibilidade:** desenvolvido com base nos arquivos da edição JAST 1.01; **ainda não foi validado numa instalação original adquirida diretamente da JAST**. A edição padrão da Steam não é suportada. O pacote SFW não inclui o jogo completo e não altera a classificação indicativa nem os demais conteúdos do jogo. Se você possui a versão original da JAST, informe os resultados dos testes pelas [Issues](https://github.com/saladacommorango-boop/my-game-managers/issues).
+A versão integral da tradução, incluindo os textos adultos, **existe**, mas não está disponível no GitHub porque o autor ainda não encontrou um local adequado para publicá-la.
 
-Para Playboy, extraia o ZIP e arraste a ISO original sobre `INSTALAR_ARRASTE_A_ISO_AQUI.bat`. O pacote não inclui a ISO nem arquivos completos do jogo. Alguns balões de ações permanecem em inglês; a validação final no PS2 está pendente.
+A edição SFW não inclui traduções classificadas como +18 ou de classificação incerta; ela **não censura nem remove o conteúdo adulto da cópia original do jogo**.
 
-**Demonbane (PS2) — dossiê técnico:** não será desenvolvido um gerenciador gráfico oficial para PS2. Em seu lugar, o arquivo `DEMONBANE_PS2_DOSSIE_TECNICO_V001.zip` foi preparado para distribuição junto à [release da tradução](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0). Inclui documentação da ISO, formatos PCK/AFS/SFD, codificação, fontes, caixas de diálogo, escolhas, código de referência do instalador, ferramentas de laboratório, testes e um guia para continuar o projeto com auxílio de IA. É material técnico para quem deseja desenvolver suas próprias ferramentas, sem arquivos completos do jogo. Não é necessário para instalar a tradução.
+## Translation Manager 1.0 RC8
 
-Para Mitsurugi Kamui Hikae, extraia o ZIP e arraste a pasta do jogo sobre `INSTALAR_ARRASTE_PASTA_AQUI.bat`. Requer uma instalação compatível da versão PC e Windows com PowerShell 5.1. A tradução foi feita com auxílio de IA e pode apresentar erros de interpretação ou formatação.
+Editor offline para criar e revisar traduções, sem necessidade de conexão à internet, inteligência artificial ou bibliotecas instaladas via pip.
 
-As traduções são projetos pessoais de **GK / Gkariel Mods**. A versão V5.2 de DOA5 não foi novamente validada em jogo após a reorganização do pacote.
+### Funcionalidades
 
-## Projetos planejados
+- Leitura de `nss.npa` original ou modificado compatível.
+- Importação e exportação de CSV UTF-8; projetos locais em JSON.
+- Filtros de tradução e pendências técnicas, busca global, substituição com prévia e edição individual.
+- Identificação dos tipos de caixas NSS quando há correspondência com o mapa estrutural.
+- Preservação de quebras de linha e marcadores de segmentos durante a geração.
+- Validação de IDs, hashes, comandos e codificação.
+- Criação de novo NPA a partir de base original ou modificada.
+- Criação de instalador ZIP, com opção de geração do executável compatível com acentos PT-BR.
+- Importação de um mesmo CSV com hashes originais em bases modificadas estruturalmente compatíveis (RC8).
 
-| Jogo | Conteúdo |
+### Executar
+
+No Windows, instale [Python](https://www.python.org/) 3.9+ com Tkinter. Extraia todos os arquivos do gerenciador na mesma pasta e execute:
+
+- `START_MANAGER.bat`, ou
+- `python demonbane_manager.py`
+
+Não é necessário compilar o programa.
+
+Abra o `nss.npa`, importe o CSV, selecione a coluna de tradução e confira os registros e as pendências. Na criação de NPA ou instalador, escolha se deseja incluir a adaptação do executável. A seleção de EXE é opcional; sem essa adaptação, seu jogo precisa já estar preparado para exibir acentos PT-BR.
+
+### CSV
+
+Formato mínimo:
+
+```csv
+id;hash_en;pt
+```
+
+Use os identificadores e hashes exportados pelo gerenciador; não invente nem renumere IDs. `text_id` é opcional. São aceitos ponto e vírgula, vírgula ou tabulação e campos multilinha entre aspas. Use UTF-8. Preserve os marcadores `<<TRECHO_002>>` e seguintes, os comandos `<k>`, tags de voz e outros comandos do motor. O RC8 não faz refluxo automático na reinserção.
+
+O modo de geração com pendências requer confirmação e não ignora verificações obrigatórias de identidade, segmentos e codificação. Verifique as pendências antes de publicar uma tradução. O mapa de caixas é informativo; caixas desconhecidas exigem conferência em jogo.
+
+### Compatibilidade
+
+Somente a edição inglesa de PC (2011), com bases originais ou modificadas estruturalmente compatíveis. Não é compatível com as versões japonesas ou com a edição PS2.
+
+Hashes SHA-256 da base suportada:
+
+- `nss.npa` original: `cc3363b96a7f23951bab2f097ec36c2e724a75d47e6bd5b20b7c5ea8bb64978d`
+- `db_usa.exe` original: `262d3cba2c08e2339ccd7f12967a173b427b82b4dd7bf8dce0dd453a5d4d8ae6`
+- `db_usa.exe` após patch V3.1: `b534be7a41e5d45a79132bf02291b823609a19c7ff843401899fda95dd4a190c`
+
+Não force a instalação se a verificação falhar. Faça backup dos arquivos e dos projetos.
+
+### Código-fonte e arquivos de suporte
+
+O fonte Python é distribuído junto do gerenciador:
+
+| Arquivo | Finalidade |
 | --- | --- |
-| Demonbane (PC) | Gerenciador da visual novel |
+| `demonbane_manager.py` | Interface Tkinter |
+| `manager_core.py` | Projetos, CSV, busca e geração |
+| `demonbane_npa.py` | Leitura e reinserção no NPA |
+| `demonbane_patchlib.py` | Validação e aplicação de patches |
+| `demonbane_instalador.py`, `modified_installer.py` | Instaladores |
+| `engine_v19_core.py`, `engine_v31_patch.py` | Adaptação de fonte e executável |
+| `hook_ansi_unicode_x86.bin` | Pequeno hook binário auxiliar da adaptação de acentos |
+| `portable_index.json.gz` | Índice de IDs, hashes e metadados estruturais, sem falas |
+| `MAPA_CAIXAS_POR_ID.csv` | Metadados de caixas |
+| `CSV_TEMPLATE.csv` | Modelo vazio de CSV |
+| `test_manager.py`, `test_rc7.py`, `test_rc8.py` | Testes automatizados |
 
-A presença de um projeto nesta lista não significa que já exista uma versão pública disponível.
+**Não remova** os arquivos auxiliares de compatibilidade. O hook binário é mantido do RC8; seu fonte Assembly separado não está incluído.
 
-## Segurança e compatibilidade
+Para executar os testes a partir da pasta do gerenciador:
 
-- Faça backup dos arquivos originais antes de instalar qualquer tradução ou mod.
-- Leia as instruções e avisos de compatibilidade da Release correspondente.
-- Versões experimentais podem conter falhas e não têm funcionamento garantido em todas as versões do jogo.
-- É necessário possuir uma instalação compatível do jogo. Os gerenciadores não incluem cópias completas dos jogos.
-- Para contribuir, consulte os guias técnicos e o código-fonte de cada gerenciador. Não anexe arquivos proprietários do jogo em issues públicas.
+```sh
+python -m unittest discover -p "test_*.py"
+```
+
+Os testes sintéticos não requerem o jogo. Os casos que verificam o EXE real são pulados quando as cópias locais de teste não estão disponíveis. A compatibilidade do RC8 foi verificada offline com 38.332 registros em bases fornecidas pelo usuário. O gerenciador continua sendo um release candidate; testes locais no Windows e no jogo são recomendados.
+
+## Problemas e sugestões
+
+Abra uma Issue informando a versão, o erro apresentado e se o seu NPA é original ou modificado. Não publique cópias de arquivos do jogo, roteiros extraídos, conteúdo privado ou traduções adultas nas Issues.
 
 ## Créditos
 
-**GK / Gkariel Mods** — traduções e ferramentas comunitárias independentes. Os jogos e seus recursos pertencem aos respectivos titulares. Sem vínculo oficial com desenvolvedoras e distribuidoras.
-
----
-
-## English
-
-Gkariel Mods provides unofficial Brazilian Portuguese (PT-BR) fan translations and PC and PlayStation 2 modding tools.
-
-**Available managers:** [Tokyo Necro Manager V1.0 Beta 2](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-manager-v1.0-beta2) (CSV/text editor, mod tools, public source archive), [Way of the Samurai 4 V1.5.4 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/wots4-manager-v1.5.4) (text/CSV/ZIP, modified-file export and installer), [BlazBlue Centralfiction V007 Beta](BlazBlue-Centralfiction/) (text editor and optional Brazilian Portuguese glyph generation), [Nitroplus Blasterz V1.18 Experimental](Nitroplus-Blasterz/) (text and supported texture editor), and [Onechanbara Z2: Chaos V1.7 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/onechanbara-v1.7) (text/CSV editor and CAT export). The Onechanbara option to exceed original byte limits is unsafe and may corrupt game files. Python with Tkinter is required for Python-based managers; see the requirements table above for details.
-
-**Standalone translations:** [Tokyo Necro PT-BR SFW V1.0 Beta 2](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/tokyo-necro-ptbr-v1.0-beta2), Onechanbara Z2: Chaos V1.0 and Dead or Alive 5 Last Round V5.2 Experimental. [Playboy: The Mansion (PS2) v1.0 Experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) uses a standalone ISO patcher for the USA / NTSC-U release (SLUS-20988), Windows 10/11 and PowerShell 5.1. No manager, Python or modloader required.
-
-**Tokyo Necro compatibility:** based on JAST edition v1.01 files; not yet confirmed on an officially purchased JAST installation. Standard Steam edition is unsupported. The SFW patch leaves sexually explicit text in its original language and does not remove adult game content.
-
-**Demonbane (PS2):** [PT-BR v1.0 Release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0) · [Documentation](Demonbane-PS2/) — standalone ISO installer for the Japanese DX Pack (SLPM-65490), with translated dialogue, choices and five subtitled videos. Full campaign testing remains pending.
-
-**Mitsurugi Kamui Hikae (PC):** [PT-BR v1.0 (V003) pre-release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/mitsurugi-kamui-hikae-ptbr-v1.0) — AI-assisted translation of text, menus and the configuration tool. Standalone differential BAT installer with automatic backups; no Python required.
-
-Planned: Demonbane PC manager. No official PS2 manager is planned; instead, the separate PS2 technical dossier (`DEMONBANE_PS2_DOSSIE_TECNICO_V001.zip`) is intended to accompany the [translation release](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/demonbane-ps2-ptbr-v1.0). It includes format documentation, installer reference code, lab tools, tests and an AI-assisted development guide. It is not required to install the translation.
-
-See [Releases](https://github.com/saladacommorango-boop/my-game-managers/releases) for downloads and compatibility notes. Always back up the original game files. These are unofficial community projects.
+GK / Gkariel Mods — projeto de fã não oficial, desenvolvido com auxílio de IA.
+Demonbane e seus respectivos materiais pertencem aos titulares dos direitos. O gerenciador não inclui o jogo, os executáveis originais, NPA integral, falas extraídas nem a tradução.
