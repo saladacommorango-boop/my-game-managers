@@ -39,6 +39,10 @@ Os links abaixo levam às releases públicas, com os arquivos, os requisitos e a
 | **Dead or Alive 5 Last Round** | [V5.2 experimental](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/doa5-ptbr-v5.2) | — |
 | **Playboy: The Mansion (PS2)** | [V1.0 — V126](https://github.com/saladacommorango-boop/my-game-managers/releases/tag/playboy-ps2-ptbr-v1.0) | — |
 
+### Demonbane PS2 — teste em console físico
+
+**Atualização de 27/12/2026:** a ISO traduzida V032 iniciou com sucesso em um PlayStation 2 real, chegando à tela inicial de START. O teste não avançou além dessa tela devido a um problema no controle. A jogabilidade, os diálogos, as escolhas e os vídeos no console físico ainda não foram validados. Consulte a [documentação de Demonbane PS2](Demonbane-PS2/README.md).
+
 ### Demonbane PC — instalação
 
 A release SFW atual inclui o instalador unificado **V515 Hotfix 1**: textos, 158 texturas de menus/HUD e três cenas animadas legendadas. Extraia o ZIP e execute `INSTALAR_TUDO.bat`. O gerenciador RC8 é disponibilizado separadamente com seu código-fonte. Requer a edição inglesa de PC compatível e Python 3.9+ com Tkinter. Para todos os detalhes e ressalvas de teste, consulte a [documentação de Demonbane PC](Demonbane-PC/README.md).
